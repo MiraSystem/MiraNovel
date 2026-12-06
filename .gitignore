@@ -1,0 +1,47 @@
+# Logs & Temp
+logs
+*.log
+*.tmp
+.cache/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+target/
+
+# Linux Release-Artefakte (AppImage) & Binaries
+release/
+*.AppImage
+*.deb
+*.exe
+dist-appimage/
+MiraNovel-Portable.zip
+MiraNovel-Portable/
+dist-portable/
+src/components/settings/setting.zip
+tools/dilek.json
+graphify-out/
+backup_fix*/
+src-tauri/target-alt/
+src-tauri/Dokumente/
+
+# Editor, AI-Tooling & OS
+.vscode/*
+!.vscode/extensions.json
+.claude/
+.agents/
+agent/
+skills-lock.json
+.idea
+.DS_Store
+Thumbs.db
+
+# Local build leftovers and source backups
+src-tauri/.target-corrupted-to-delete/
+src/components/print/Print.zip
+__pycache__/

@@ -1,0 +1,191 @@
+{
+  "language": "en",
+  "ui": {
+    "title": "MiraNovel Help",
+    "search": "Search help",
+    "empty": "No results",
+    "back": "Back",
+    "close": "Close",
+    "steps": "Steps",
+    "availability": "Availability",
+    "ready": "Available",
+    "partial": "Partial / version dependent",
+    "planned": "Planned"
+  },
+  "categories": {
+    "start": "Getting started",
+    "writing": "Writing",
+    "planning": "Planning",
+    "story": "Story Bible",
+    "output": "Output & safety",
+    "extras": "Add-ons",
+    "settings": "Settings"
+  },
+  "topics": [
+    {
+      "id": "getting-started",
+      "category": "start",
+      "status": "ready",
+      "title": "Getting started",
+      "summary": "MiraNovel organizes long writing projects in one workspace.",
+      "steps": [
+        "Create a project from File or the welcome screen.",
+        "Add chapters and scenes in the Binder, then write in the editor."
+      ]
+    },
+    {
+      "id": "projects",
+      "category": "start",
+      "status": "partial",
+      "title": "Opening and saving projects",
+      "summary": "The single-file .miranovel format is under development; older project folders remain relevant.",
+      "steps": [
+        "Open projects through project management and check format support.",
+        "Use Ctrl+S to save; full container integration and recovery are still in progress."
+      ]
+    },
+    {
+      "id": "binder",
+      "category": "writing",
+      "status": "ready",
+      "title": "Binder: chapters and scenes",
+      "summary": "The Binder shows your project hierarchy.",
+      "steps": [
+        "Select a chapter or scene in the left panel.",
+        "Organize the order and edit related metadata in the Inspector."
+      ]
+    },
+    {
+      "id": "editor",
+      "category": "writing",
+      "status": "ready",
+      "title": "Editor and formatting",
+      "summary": "Write and format scenes in the TipTap editor.",
+      "steps": [
+        "Select text to apply bold or italics.",
+        "Use Ctrl+B and Ctrl+I, and explore fonts and views in the toolbar."
+      ]
+    },
+    {
+      "id": "inspector",
+      "category": "writing",
+      "status": "ready",
+      "title": "Inspector and metadata",
+      "summary": "The Inspector shows scene details such as synopsis, status, and notes.",
+      "steps": [
+        "Select a scene in the Binder.",
+        "Edit its metadata in the right panel; linked fields depend on the app version."
+      ]
+    },
+    {
+      "id": "planning",
+      "category": "planning",
+      "status": "ready",
+      "title": "Corkboard and Outliner",
+      "summary": "Corkboard displays scene cards; Outliner shows a structured table.",
+      "steps": [
+        "Switch views using the view controls.",
+        "Use cards to plan the plot and the table to inspect structure and status."
+      ]
+    },
+    {
+      "id": "characters",
+      "category": "story",
+      "status": "ready",
+      "title": "Characters, places, and research",
+      "summary": "Character and place dossiers store background information about your story.",
+      "steps": [
+        "Open Characters, Worldbuilding, or Research in the Binder.",
+        "Maintain names, traits, locations, and sources centrally."
+      ]
+    },
+    {
+      "id": "scene-intelligence",
+      "category": "story",
+      "status": "partial",
+      "title": "Scene Intelligence and Timeline",
+      "summary": "Links between scenes, POV characters, places, and time are being developed incrementally.",
+      "steps": [
+        "Check which links your installed version supports.",
+        "Review continuity warnings manually; they are suggestions, not proven errors."
+      ]
+    },
+    {
+      "id": "export",
+      "category": "output",
+      "status": "ready",
+      "title": "Compile, export, and print",
+      "summary": "Compile assembles selected manuscript sections for publication.",
+      "steps": [
+        "Open Compile and choose sections and an output format.",
+        "Review the preview; available export options vary by version."
+      ]
+    },
+    {
+      "id": "backups",
+      "category": "output",
+      "status": "partial",
+      "title": "Backups and recovery",
+      "summary": "Snapshots and backups preserve earlier versions; container crash recovery is still evolving.",
+      "steps": [
+        "Create a backup before major edits.",
+        "Test recovery on a copy, not on your only original project."
+      ]
+    },
+    {
+      "id": "lektorat",
+      "category": "extras",
+      "status": "available",
+      "title": "Proofreading (Lektorat)",
+      "summary": "Integrated offline module for spelling, grammar, and style checking.",
+      "steps": [
+        "Enable the desired checks in Settings under Spelling or Lektorat.",
+        "Review suggestions before accepting; changes require confirmation."
+      ]
+    },
+    {
+      "id": "tts",
+      "category": "extras",
+      "status": "planned",
+      "title": "Read aloud and character voices",
+      "summary": "Offline read-aloud with per-character voices is planned.",
+      "steps": [
+        "First check whether your version provides playback controls.",
+        "Automatic speaker detection can be ambiguous; verify assignments manually."
+      ]
+    },
+    {
+      "id": "appearance",
+      "category": "settings",
+      "status": "partial",
+      "title": "Languages, themes, and icons",
+      "summary": "The UI supports nine languages and themes; additional icon sets are documented as an extension.",
+      "steps": [
+        "Change language in Settings and check the immediate translation.",
+        "Select themes or icon sets when available in your version."
+      ]
+    },
+    {
+      "id": "search",
+      "category": "writing",
+      "status": "ready",
+      "title": "Find and replace",
+      "summary": "Search locates text in a scene or project.",
+      "steps": [
+        "Open search from the interface.",
+        "Review matches and replacements, especially across the entire project."
+      ]
+    },
+    {
+      "id": "snapshots",
+      "category": "output",
+      "status": "ready",
+      "title": "Snapshots",
+      "summary": "Snapshots retain earlier document versions.",
+      "steps": [
+        "Open Snapshots for the selected scene.",
+        "Create one before major revisions and review the comparison view."
+      ]
+    }
+  ]
+}

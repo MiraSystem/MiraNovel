@@ -1,0 +1,60 @@
+
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "MiraNovel",
+  "version": "0.1.0",
+  "identifier": "app.miranovel.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "MiraNovel",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self' ipc: http://ipc.localhost; img-src 'self' asset: http://asset.localhost blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; font-src 'self' data:;"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Utility",
+    "publisher": "MiraNovel Development",
+    "shortDescription": "Schreibprogramm für Romane",
+    "longDescription": "MiraNovel ist ein professionelles Schreibprogramm für Romane mit Binder, Outline, Snapshots und Export.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "fileAssociations": [
+      {
+        "ext": ["miranovel"],
+        "name": "MiraNovel-Projekt",
+        "description": "MiraNovel Roman-Projektdatei",
+        "mimeType": "application/x-miranovel-project",
+        "role": "Editor"
+      }
+    ],
+    "resources": [
+      "binaries/typst-x86_64-unknown-linux-gnu",
+      "resources/dictionaries/**/*",
+      "resources/dict/**/*"
+    ],
+    "windows": {
+      "certificateThumbprint": "DEIN_ZERTIFIKAT_THUMBPRINT",
+      "digestAlgorithm": "sha256",
+      "timestampUrl": "http://timestamp.digicert.com",
+      "tsp": true
+    }
+  }
+}

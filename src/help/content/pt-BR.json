@@ -1,0 +1,191 @@
+{
+  "language": "pt-BR",
+  "ui": {
+    "title": "Ajuda do MiraNovel",
+    "search": "Pesquisar ajuda",
+    "empty": "Nenhum resultado",
+    "back": "Voltar",
+    "close": "Fechar",
+    "steps": "Etapas",
+    "availability": "Disponibilidade",
+    "ready": "Disponível",
+    "partial": "Parcial / depende da versão",
+    "planned": "Planejado"
+  },
+  "categories": {
+    "start": "Primeiros passos",
+    "writing": "Escrita",
+    "planning": "Planejamento",
+    "story": "Universo da história",
+    "output": "Saída e segurança",
+    "extras": "Módulos extras",
+    "settings": "Configurações"
+  },
+  "topics": [
+    {
+      "id": "getting-started",
+      "category": "start",
+      "status": "ready",
+      "title": "Primeiros passos",
+      "summary": "O MiraNovel organiza projetos longos de escrita em um único espaço.",
+      "steps": [
+        "Crie um projeto no menu Arquivo ou na tela inicial.",
+        "Adicione capítulos e cenas no organizador e escreva no editor."
+      ]
+    },
+    {
+      "id": "projects",
+      "category": "start",
+      "status": "partial",
+      "title": "Abrir e salvar projetos",
+      "summary": "O formato .miranovel de arquivo único está em desenvolvimento; pastas antigas ainda são relevantes.",
+      "steps": [
+        "Abra pelo gerenciador de projetos e confira o formato.",
+        "Salve com Ctrl+S; a integração e a recuperação ainda estão em andamento."
+      ]
+    },
+    {
+      "id": "binder",
+      "category": "writing",
+      "status": "ready",
+      "title": "Organizador: capítulos e cenas",
+      "summary": "O organizador mostra a estrutura do projeto.",
+      "steps": [
+        "Selecione um capítulo ou cena à esquerda.",
+        "Organize a ordem e edite os metadados no Inspector."
+      ]
+    },
+    {
+      "id": "editor",
+      "category": "writing",
+      "status": "ready",
+      "title": "Editor e formatação",
+      "summary": "Escreva e formate cenas com o TipTap.",
+      "steps": [
+        "Selecione o texto para negrito ou itálico.",
+        "Use Ctrl+B e Ctrl+I e confira fonte e visualização na barra."
+      ]
+    },
+    {
+      "id": "inspector",
+      "category": "writing",
+      "status": "ready",
+      "title": "Inspector e metadados",
+      "summary": "O Inspector mostra sinopse, status e notas da cena.",
+      "steps": [
+        "Selecione uma cena no organizador.",
+        "Edite metadados à direita; alguns vínculos dependem da versão."
+      ]
+    },
+    {
+      "id": "planning",
+      "category": "planning",
+      "status": "ready",
+      "title": "Corkboard e Outliner",
+      "summary": "Corkboard exibe cartões de cenas; Outliner mostra uma tabela.",
+      "steps": [
+        "Alterne as visualizações pelos controles.",
+        "Use cartões para o enredo e tabela para status e estrutura."
+      ]
+    },
+    {
+      "id": "characters",
+      "category": "story",
+      "status": "ready",
+      "title": "Personagens, locais e pesquisa",
+      "summary": "Dossiês guardam informações sobre personagens e locais.",
+      "steps": [
+        "Abra Personagens, Mundo ou Pesquisa no organizador.",
+        "Mantenha nomes, características, locais e fontes centralizados."
+      ]
+    },
+    {
+      "id": "scene-intelligence",
+      "category": "story",
+      "status": "partial",
+      "title": "Scene Intelligence e linha do tempo",
+      "summary": "Ligações entre cena, ponto de vista, lugar e tempo estão sendo desenvolvidas.",
+      "steps": [
+        "Confira os vínculos disponíveis na sua versão.",
+        "Revise alertas de continuidade: não são erros comprovados."
+      ]
+    },
+    {
+      "id": "export",
+      "category": "output",
+      "status": "ready",
+      "title": "Compilar, exportar e imprimir",
+      "summary": "Compile reúne trechos do manuscrito para publicação.",
+      "steps": [
+        "Abra Compile e escolha trechos e formato.",
+        "Confira a prévia; as opções variam conforme a versão."
+      ]
+    },
+    {
+      "id": "backups",
+      "category": "output",
+      "status": "partial",
+      "title": "Backup e recuperação",
+      "summary": "Snapshots e backups preservam versões; a recuperação após falhas segue em desenvolvimento.",
+      "steps": [
+        "Faça backup antes de grandes alterações.",
+        "Teste a restauração em uma cópia, não no único original."
+      ]
+    },
+    {
+      "id": "lektorat",
+      "category": "extras",
+      "status": "available",
+      "title": "Revisão (Lektorat)",
+      "summary": "Módulo offline integrado para ortografia, gramática e estilo.",
+      "steps": [
+        "Ative as verificações desejadas em Configurações.",
+        "Revise sugestões antes de confirmar alterações."
+      ]
+    },
+    {
+      "id": "tts",
+      "category": "extras",
+      "status": "planned",
+      "title": "Leitura em voz alta e vozes",
+      "summary": "Está planejada leitura offline com vozes por personagem.",
+      "steps": [
+        "Confira se sua versão oferece controles de áudio.",
+        "A identificação automática pode ser ambígua; confirme as vozes."
+      ]
+    },
+    {
+      "id": "appearance",
+      "category": "settings",
+      "status": "partial",
+      "title": "Idiomas, temas e ícones",
+      "summary": "A interface oferece nove idiomas e temas; outros conjuntos de ícones estão planejados.",
+      "steps": [
+        "Altere o idioma em Configurações.",
+        "Escolha temas e ícones se disponíveis na sua versão."
+      ]
+    },
+    {
+      "id": "search",
+      "category": "writing",
+      "status": "ready",
+      "title": "Localizar e substituir",
+      "summary": "A pesquisa encontra texto em cenas ou no projeto.",
+      "steps": [
+        "Abra a busca pela interface.",
+        "Confira as substituições, especialmente as globais."
+      ]
+    },
+    {
+      "id": "snapshots",
+      "category": "output",
+      "status": "ready",
+      "title": "Snapshots",
+      "summary": "Snapshots guardam versões anteriores do documento.",
+      "steps": [
+        "Abra os snapshots da cena selecionada.",
+        "Crie um antes de revisões e compare as versões."
+      ]
+    }
+  ]
+}

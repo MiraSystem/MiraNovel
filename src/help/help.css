@@ -1,0 +1,18 @@
+.mn-help-backdrop { position: fixed; inset: 0; background: rgb(0 0 0 / .58); z-index: 9000; display: grid; place-items: center; padding: 16px; }
+.mn-help-dialog { width: min(960px, 100%); height: min(720px, 90vh); display: flex; flex-direction: column; background: var(--color-background, #fff); color: var(--color-foreground, #20252b); border: 1px solid var(--color-border, #adb5bd); border-radius: 12px; box-shadow: 0 24px 80px rgb(0 0 0 / .25); overflow: hidden; }
+.mn-help-header { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--color-border, #adb5bd); padding: 12px 20px; }
+.mn-help-header h2 { margin: 0; font-size: 1.15rem; font-weight: 650; }
+.mn-help-header button { background: transparent; color: inherit; border: 0; font-size: 1.7rem; cursor: pointer; min-width: 36px; min-height: 36px; }
+.mn-help-body { min-height: 0; flex: 1; display: grid; grid-template-columns: minmax(220px, 34%) minmax(0, 1fr); }
+.mn-help-index { overflow: auto; padding: 16px; border-right: 1px solid var(--color-border, #adb5bd); }
+.mn-help-index input { width: 100%; padding: 10px; border: 1px solid var(--color-border, #adb5bd); border-radius: 6px; background: var(--color-background, #fff); color: inherit; }
+.mn-help-index h3 { font-size: .8rem; margin: 22px 0 8px; opacity: .72; }
+.mn-help-index section button { width: 100%; text-align: left; border: 0; background: transparent; color: inherit; display: block; padding: 9px; border-radius: 6px; cursor: pointer; }
+.mn-help-index section button:hover, .mn-help-index button[aria-current=page] { background: var(--color-muted, #e8eaf0); color: var(--color-foreground, #20252b); }
+.mn-help-article { padding: 28px; overflow: auto; line-height: 1.65; }
+.mn-help-article h3 { font-size: 1.3rem; margin: 0 0 12px; }
+.mn-help-article h4 { margin-bottom: 6px; }
+.mn-help-article li { margin-bottom: 9px; }
+.mn-help-status { font-size: .86rem; opacity: .75; }
+.mn-help-dialog :focus-visible { outline: 2px solid var(--color-primary, #266deb); outline-offset: 2px; }
+@media (max-width: 640px) { .mn-help-body { grid-template-columns: 1fr; grid-template-rows: 44% minmax(0, 1fr); } .mn-help-index { border-right: 0; border-bottom: 1px solid var(--color-border, #adb5bd); } .mn-help-article { padding: 16px; } }

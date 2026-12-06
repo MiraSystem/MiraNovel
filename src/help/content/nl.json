@@ -1,0 +1,191 @@
+{
+  "language": "nl",
+  "ui": {
+    "title": "MiraNovel Help",
+    "search": "Zoeken in help",
+    "empty": "Geen resultaten",
+    "back": "Terug",
+    "close": "Sluiten",
+    "steps": "Stappen",
+    "availability": "Beschikbaarheid",
+    "ready": "Beschikbaar",
+    "partial": "Gedeeltelijk / versieafhankelijk",
+    "planned": "Gepland"
+  },
+  "categories": {
+    "start": "Aan de slag",
+    "writing": "Schrijven",
+    "planning": "Plannen",
+    "story": "Verhaalwereld",
+    "output": "Uitvoer en veiligheid",
+    "extras": "Uitbreidingen",
+    "settings": "Instellingen"
+  },
+  "topics": [
+    {
+      "id": "getting-started",
+      "category": "start",
+      "status": "ready",
+      "title": "Aan de slag",
+      "summary": "MiraNovel organiseert lange schrijfprojecten in één werkruimte.",
+      "steps": [
+        "Maak een project via Bestand of het startscherm.",
+        "Voeg hoofdstukken en scènes toe in de Binder en schrijf in de editor."
+      ]
+    },
+    {
+      "id": "projects",
+      "category": "start",
+      "status": "partial",
+      "title": "Projecten openen en opslaan",
+      "summary": "Het .miranovel-formaat als enkel bestand wordt ontwikkeld; oudere projectmappen blijven relevant.",
+      "steps": [
+        "Open via projectbeheer en controleer formaatondersteuning.",
+        "Sla op met Ctrl+S; integratie en herstel worden nog uitgebreid."
+      ]
+    },
+    {
+      "id": "binder",
+      "category": "writing",
+      "status": "ready",
+      "title": "Binder: hoofdstukken en scènes",
+      "summary": "De Binder toont de projectstructuur.",
+      "steps": [
+        "Selecteer links een hoofdstuk of scène.",
+        "Orden de onderdelen en bewerk metagegevens in de Inspector."
+      ]
+    },
+    {
+      "id": "editor",
+      "category": "writing",
+      "status": "ready",
+      "title": "Editor en opmaak",
+      "summary": "Schrijf en formatteer scènes met TipTap.",
+      "steps": [
+        "Selecteer tekst voor vet of cursief.",
+        "Gebruik Ctrl+B en Ctrl+I; bekijk lettertypes en weergaven in de werkbalk."
+      ]
+    },
+    {
+      "id": "inspector",
+      "category": "writing",
+      "status": "ready",
+      "title": "Inspector en metagegevens",
+      "summary": "De Inspector toont synopsis, status en notities van de scène.",
+      "steps": [
+        "Selecteer een scène in de Binder.",
+        "Bewerk rechts metagegevens; gekoppelde velden hangen af van de versie."
+      ]
+    },
+    {
+      "id": "planning",
+      "category": "planning",
+      "status": "ready",
+      "title": "Corkboard en Outliner",
+      "summary": "Corkboard toont scènekaarten; Outliner biedt een overzichtstabel.",
+      "steps": [
+        "Wissel van weergave met de knoppen.",
+        "Gebruik kaarten voor de verhaallijn en de tabel voor structuur."
+      ]
+    },
+    {
+      "id": "characters",
+      "category": "story",
+      "status": "ready",
+      "title": "Personages, locaties en onderzoek",
+      "summary": "Dossiers bewaren achtergrondinformatie over personages en locaties.",
+      "steps": [
+        "Open Personages, Wereldbouw of Onderzoek in de Binder.",
+        "Beheer namen, eigenschappen, locaties en bronnen centraal."
+      ]
+    },
+    {
+      "id": "scene-intelligence",
+      "category": "story",
+      "status": "partial",
+      "title": "Scene Intelligence en tijdlijn",
+      "summary": "Koppelingen tussen scène, perspectief, plaats en tijd worden stapsgewijs ontwikkeld.",
+      "steps": [
+        "Controleer welke koppelingen jouw versie ondersteunt.",
+        "Beoordeel continuïteitsmeldingen zelf; ze bewijzen geen fout."
+      ]
+    },
+    {
+      "id": "export",
+      "category": "output",
+      "status": "ready",
+      "title": "Compileren, exporteren en afdrukken",
+      "summary": "Compile bundelt gekozen manuscriptdelen voor uitvoer.",
+      "steps": [
+        "Open Compile en kies onderdelen en uitvoerformaat.",
+        "Controleer het voorbeeld; opties verschillen per versie."
+      ]
+    },
+    {
+      "id": "backups",
+      "category": "output",
+      "status": "partial",
+      "title": "Back-ups en herstel",
+      "summary": "Snapshots en back-ups bewaren versies; crashherstel wordt verder ontwikkeld.",
+      "steps": [
+        "Maak een back-up voor grote wijzigingen.",
+        "Test herstel op een kopie, niet op het enige origineel."
+      ]
+    },
+    {
+      "id": "lektorat",
+      "category": "extras",
+      "status": "available",
+      "title": "Redactie (Lektorat)",
+      "summary": "Geïntegreerde offline module voor spelling, grammatica en stijl.",
+      "steps": [
+        "Schakel de gewenste controles in via Instellingen.",
+        "Beoordeel suggesties voordat je wijzigingen bevestigt."
+      ]
+    },
+    {
+      "id": "tts",
+      "category": "extras",
+      "status": "planned",
+      "title": "Voorlezen en personagestemmen",
+      "summary": "Offline voorlezen met een stem per personage staat op de planning.",
+      "steps": [
+        "Controleer of jouw versie afspeelbediening heeft.",
+        "Sprekerherkenning kan onduidelijk zijn; verifieer de toewijzing."
+      ]
+    },
+    {
+      "id": "appearance",
+      "category": "settings",
+      "status": "partial",
+      "title": "Talen, thema’s en pictogrammen",
+      "summary": "De interface ondersteunt negen talen en thema’s; extra pictogramsets zijn gepland.",
+      "steps": [
+        "Wijzig de taal in Instellingen.",
+        "Kies een thema of pictogramset indien beschikbaar."
+      ]
+    },
+    {
+      "id": "search",
+      "category": "writing",
+      "status": "ready",
+      "title": "Zoeken en vervangen",
+      "summary": "Zoeken vindt tekst in een scène of project.",
+      "steps": [
+        "Open zoeken via de interface.",
+        "Controleer vervangingen, vooral in het hele project."
+      ]
+    },
+    {
+      "id": "snapshots",
+      "category": "output",
+      "status": "ready",
+      "title": "Snapshots",
+      "summary": "Snapshots bewaren eerdere documentversies.",
+      "steps": [
+        "Open snapshots van de geselecteerde scène.",
+        "Maak er een voor grote revisies en vergelijk de versies."
+      ]
+    }
+  ]
+}

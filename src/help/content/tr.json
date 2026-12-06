@@ -1,0 +1,191 @@
+{
+  "language": "tr",
+  "ui": {
+    "title": "MiraNovel Yardım",
+    "search": "Yardımda ara",
+    "empty": "Sonuç yok",
+    "back": "Geri",
+    "close": "Kapat",
+    "steps": "Adımlar",
+    "availability": "Kullanılabilirlik",
+    "ready": "Mevcut",
+    "partial": "Kısmi / sürüme bağlı",
+    "planned": "Planlandı"
+  },
+  "categories": {
+    "start": "Başlangıç",
+    "writing": "Yazma",
+    "planning": "Planlama",
+    "story": "Hikâye Ansiklopedisi",
+    "output": "Çıktı ve güvenlik",
+    "extras": "Ek modüller",
+    "settings": "Ayarlar"
+  },
+  "topics": [
+    {
+      "id": "getting-started",
+      "category": "start",
+      "status": "ready",
+      "title": "Başlarken",
+      "summary": "MiraNovel, uzun yazı projelerini tek bir çalışma alanında düzenler.",
+      "steps": [
+        "Dosya menüsünden veya başlangıç ekranından proje oluşturun.",
+        "Binder içinde bölüm ve sahneler ekleyip editörde yazmaya başlayın."
+      ]
+    },
+    {
+      "id": "projects",
+      "category": "start",
+      "status": "partial",
+      "title": "Projeleri açma ve kaydetme",
+      "summary": "Tek dosyalı .miranovel biçimi geliştirilmekte; eski proje klasörleri de desteklenmelidir.",
+      "steps": [
+        "Proje yönetiminden dosyayı açın ve biçim desteğini kontrol edin.",
+        "Ctrl+S ile kaydedin; kapsayıcı entegrasyonu ve kurtarma çalışmaları sürüyor."
+      ]
+    },
+    {
+      "id": "binder",
+      "category": "writing",
+      "status": "ready",
+      "title": "Binder: bölümler ve sahneler",
+      "summary": "Binder, projenizin hiyerarşisini gösterir.",
+      "steps": [
+        "Soldan bölüm veya sahne seçin.",
+        "Sıralamayı düzenleyin ve Inspector içindeki meta verileri kullanın."
+      ]
+    },
+    {
+      "id": "editor",
+      "category": "writing",
+      "status": "ready",
+      "title": "Editör ve biçimlendirme",
+      "summary": "TipTap editöründe sahneleri yazıp biçimlendirebilirsiniz.",
+      "steps": [
+        "Kalın veya italik yapmak için metni seçin.",
+        "Ctrl+B ve Ctrl+I kullanın; yazı tipi ve görünümü araç çubuğundan seçin."
+      ]
+    },
+    {
+      "id": "inspector",
+      "category": "writing",
+      "status": "ready",
+      "title": "Inspector ve meta veriler",
+      "summary": "Inspector, sahne özeti, durum ve notları gösterir.",
+      "steps": [
+        "Binder üzerinden sahne seçin.",
+        "Sağ panelde meta verileri düzenleyin; bağlantılı alanlar sürüme bağlıdır."
+      ]
+    },
+    {
+      "id": "planning",
+      "category": "planning",
+      "status": "ready",
+      "title": "Corkboard ve Outliner",
+      "summary": "Corkboard sahneleri kartlarla, Outliner ise tabloyla gösterir.",
+      "steps": [
+        "Görünüm denetiminden istediğiniz ekrana geçin.",
+        "Olay örgüsü için kartları, durum ve yapı için tabloyu kullanın."
+      ]
+    },
+    {
+      "id": "characters",
+      "category": "story",
+      "status": "ready",
+      "title": "Karakterler, yerler ve araştırma",
+      "summary": "Karakter ve yer dosyaları hikâyenizin arka planını saklar.",
+      "steps": [
+        "Binder içinde Karakterler, Dünya Kurma veya Araştırma bölümünü açın.",
+        "İsim, özellik, yer ve kaynakları tek merkezde yönetin."
+      ]
+    },
+    {
+      "id": "scene-intelligence",
+      "category": "story",
+      "status": "partial",
+      "title": "Scene Intelligence ve Zaman Çizelgesi",
+      "summary": "Sahne, bakış açısı, yer ve zaman bağlantıları aşamalı geliştiriliyor.",
+      "steps": [
+        "Kurulu sürümün desteklediği bağlantıları kontrol edin.",
+        "Süreklilik uyarılarını elle doğrulayın; kesin hata değildir."
+      ]
+    },
+    {
+      "id": "export",
+      "category": "output",
+      "status": "ready",
+      "title": "Derleme, dışa aktarma ve yazdırma",
+      "summary": "Compile, seçilen el yazması bölümlerini çıktı için birleştirir.",
+      "steps": [
+        "Compile ekranında bölümleri ve çıktı biçimini seçin.",
+        "Önizlemeyi kontrol edin; seçenekler sürüme göre değişir."
+      ]
+    },
+    {
+      "id": "backups",
+      "category": "output",
+      "status": "partial",
+      "title": "Yedekleme ve kurtarma",
+      "summary": "Anlık görüntüler ve yedekler eski sürümleri korur; çökme kurtarma geliştiriliyor.",
+      "steps": [
+        "Büyük değişikliklerden önce yedek alın.",
+        "Kurtarmayı tek asıl dosyada değil, kopyada deneyin."
+      ]
+    },
+    {
+      "id": "lektorat",
+      "category": "extras",
+      "status": "available",
+      "title": "Redaksiyon (Lektorat)",
+      "summary": "Yazım, dilbilgisi ve üslup denetimi için entegre çevrimdışı modül.",
+      "steps": [
+        "İstediğiniz denetimleri Ayarlar bölümünden etkinleştirin.",
+        "Önerileri inceleyin; değişiklikler onay gerektirir."
+      ]
+    },
+    {
+      "id": "tts",
+      "category": "extras",
+      "status": "planned",
+      "title": "Sesli okuma ve karakter sesleri",
+      "summary": "Karakterlere özel çevrimdışı sesli okuma özelliği planlanıyor.",
+      "steps": [
+        "Sürümünüzde oynatma denetimlerini kontrol edin.",
+        "Otomatik konuşmacı algılaması belirsiz olabilir; atamaları doğrulayın."
+      ]
+    },
+    {
+      "id": "appearance",
+      "category": "settings",
+      "status": "partial",
+      "title": "Diller, temalar ve simgeler",
+      "summary": "Arayüz dokuz dil ve temaları destekler; ek simge setleri geliştirme planındadır.",
+      "steps": [
+        "Dili Ayarlar bölümünden değiştirin.",
+        "Tema veya simge setini yalnızca sürümünüzde varsa seçin."
+      ]
+    },
+    {
+      "id": "search",
+      "category": "writing",
+      "status": "ready",
+      "title": "Bul ve değiştir",
+      "summary": "Arama, sahne veya projede metin bulur.",
+      "steps": [
+        "Aramayı arayüzden açın.",
+        "Özellikle proje genelindeki değiştirmeleri dikkatle kontrol edin."
+      ]
+    },
+    {
+      "id": "snapshots",
+      "category": "output",
+      "status": "ready",
+      "title": "Anlık görüntüler",
+      "summary": "Anlık görüntüler belgenin eski sürümlerini saklar.",
+      "steps": [
+        "Seçili sahnenin anlık görüntülerini açın.",
+        "Büyük düzenlemelerden önce görüntü oluşturup karşılaştırın."
+      ]
+    }
+  ]
+}

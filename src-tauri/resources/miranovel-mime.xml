@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-miranovel-project">
+    <comment>MiraNovel Roman-Projektdatei</comment>
+    <comment xml:lang="de">MiraNovel Roman-Projektdatei</comment>
+    <comment xml:lang="en">MiraNovel Novel Project</comment>
+    <glob pattern="*.miranovel"/>
+    <magic priority="80">
+      <match type="string" offset="0" value="MIRANOVEL"/>
+    </magic>
+    <icon name="application-x-miranovel-project"/>
+  </mime-type>
+</mime-info>

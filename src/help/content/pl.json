@@ -1,0 +1,191 @@
+{
+  "language": "pl",
+  "ui": {
+    "title": "Pomoc MiraNovel",
+    "search": "Szukaj w pomocy",
+    "empty": "Brak wyników",
+    "back": "Wstecz",
+    "close": "Zamknij",
+    "steps": "Kroki",
+    "availability": "Dostępność",
+    "ready": "Dostępne",
+    "partial": "Częściowo / zależnie od wersji",
+    "planned": "Planowane"
+  },
+  "categories": {
+    "start": "Pierwsze kroki",
+    "writing": "Pisanie",
+    "planning": "Planowanie",
+    "story": "Świat opowieści",
+    "output": "Eksport i bezpieczeństwo",
+    "extras": "Dodatki",
+    "settings": "Ustawienia"
+  },
+  "topics": [
+    {
+      "id": "getting-started",
+      "category": "start",
+      "status": "ready",
+      "title": "Pierwsze kroki",
+      "summary": "MiraNovel organizuje długie projekty pisarskie w jednym obszarze roboczym.",
+      "steps": [
+        "Utwórz projekt z menu Plik lub ekranu startowego.",
+        "Dodaj rozdziały i sceny w panelu Binder, a następnie pisz w edytorze."
+      ]
+    },
+    {
+      "id": "projects",
+      "category": "start",
+      "status": "partial",
+      "title": "Otwieranie i zapisywanie projektów",
+      "summary": "Format pojedynczego pliku .miranovel jest rozwijany; starsze foldery nadal mają znaczenie.",
+      "steps": [
+        "Otwórz projekt przez menedżer i sprawdź obsługę formatu.",
+        "Zapisz Ctrl+S; integracja i odzyskiwanie są nadal rozwijane."
+      ]
+    },
+    {
+      "id": "binder",
+      "category": "writing",
+      "status": "ready",
+      "title": "Binder: rozdziały i sceny",
+      "summary": "Binder pokazuje strukturę projektu.",
+      "steps": [
+        "Wybierz rozdział lub scenę po lewej stronie.",
+        "Uporządkuj elementy i edytuj metadane w Inspektorze."
+      ]
+    },
+    {
+      "id": "editor",
+      "category": "writing",
+      "status": "ready",
+      "title": "Edytor i formatowanie",
+      "summary": "Pisz i formatuj sceny w edytorze TipTap.",
+      "steps": [
+        "Zaznacz tekst, aby włączyć pogrubienie lub kursywę.",
+        "Użyj Ctrl+B i Ctrl+I; sprawdź czcionki i widoki na pasku."
+      ]
+    },
+    {
+      "id": "inspector",
+      "category": "writing",
+      "status": "ready",
+      "title": "Inspektor i metadane",
+      "summary": "Inspektor pokazuje streszczenie, status i notatki sceny.",
+      "steps": [
+        "Wybierz scenę w panelu Binder.",
+        "Edytuj metadane z prawej; powiązane pola zależą od wersji."
+      ]
+    },
+    {
+      "id": "planning",
+      "category": "planning",
+      "status": "ready",
+      "title": "Corkboard i Outliner",
+      "summary": "Corkboard wyświetla karty scen, a Outliner tabelę struktury.",
+      "steps": [
+        "Przełącz widok przyciskami.",
+        "Użyj kart do fabuły, a tabeli do statusów i struktury."
+      ]
+    },
+    {
+      "id": "characters",
+      "category": "story",
+      "status": "ready",
+      "title": "Postacie, miejsca i materiały",
+      "summary": "Kartoteki przechowują wiedzę o postaciach i miejscach.",
+      "steps": [
+        "Otwórz Postacie, Świat lub Badania w panelu Binder.",
+        "Zarządzaj nazwami, cechami, miejscami i źródłami centralnie."
+      ]
+    },
+    {
+      "id": "scene-intelligence",
+      "category": "story",
+      "status": "partial",
+      "title": "Scene Intelligence i oś czasu",
+      "summary": "Powiązania sceny, perspektywy, miejsca i czasu są stopniowo rozwijane.",
+      "steps": [
+        "Sprawdź dostępne powiązania w zainstalowanej wersji.",
+        "Weryfikuj ostrzeżenia spójności; nie oznaczają pewnego błędu."
+      ]
+    },
+    {
+      "id": "export",
+      "category": "output",
+      "status": "ready",
+      "title": "Kompilacja, eksport i druk",
+      "summary": "Compile zbiera wybrane części rękopisu do publikacji.",
+      "steps": [
+        "Otwórz Compile i wybierz części oraz format.",
+        "Sprawdź podgląd; opcje zależą od wersji."
+      ]
+    },
+    {
+      "id": "backups",
+      "category": "output",
+      "status": "partial",
+      "title": "Kopie zapasowe i odzyskiwanie",
+      "summary": "Migawki i kopie zachowują wersje; odzyskiwanie po awarii jest rozwijane.",
+      "steps": [
+        "Zrób kopię przed dużymi zmianami.",
+        "Testuj odzyskiwanie na kopii, nie na jedynym oryginale."
+      ]
+    },
+    {
+      "id": "lektorat",
+      "category": "extras",
+      "status": "available",
+      "title": "Korekta (Lektorat)",
+      "summary": "Zintegrowany moduł offline do sprawdzania pisowni, gramatyki i stylu.",
+      "steps": [
+        "Włącz wybrane sprawdzenia w Ustawieniach.",
+        "Zweryfikuj sugestie przed zatwierdzeniem zmian."
+      ]
+    },
+    {
+      "id": "tts",
+      "category": "extras",
+      "status": "planned",
+      "title": "Czytanie na głos i głosy postaci",
+      "summary": "Planowane jest czytanie offline z osobnymi głosami postaci.",
+      "steps": [
+        "Sprawdź, czy wersja udostępnia sterowanie odtwarzaniem.",
+        "Rozpoznawanie mówcy bywa niejednoznaczne; sprawdź przypisania."
+      ]
+    },
+    {
+      "id": "appearance",
+      "category": "settings",
+      "status": "partial",
+      "title": "Języki, motywy i ikony",
+      "summary": "Interfejs obsługuje dziewięć języków i motywy; kolejne zestawy ikon są planowane.",
+      "steps": [
+        "Zmień język w Ustawieniach.",
+        "Wybierz motyw lub ikony, jeśli są dostępne w wersji."
+      ]
+    },
+    {
+      "id": "search",
+      "category": "writing",
+      "status": "ready",
+      "title": "Znajdź i zamień",
+      "summary": "Wyszukiwanie odnajduje tekst w scenie lub projekcie.",
+      "steps": [
+        "Otwórz wyszukiwanie z interfejsu.",
+        "Sprawdź zamiany, zwłaszcza w całym projekcie."
+      ]
+    },
+    {
+      "id": "snapshots",
+      "category": "output",
+      "status": "ready",
+      "title": "Migawki",
+      "summary": "Migawki zachowują wcześniejsze wersje dokumentu.",
+      "steps": [
+        "Otwórz migawki wybranej sceny.",
+        "Utwórz migawkę przed większą redakcją i porównaj wersje."
+      ]
+    }
+  ]
+}

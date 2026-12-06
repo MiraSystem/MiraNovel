@@ -1,0 +1,118 @@
+/* MiraNovel Advanced Print Studio Styles */
+
+@page {
+  /* Dynamische Seitengröße und Ränder, gesteuert über printEngine.ts */
+  margin: var(--print-margin-top, 25mm) var(--print-margin-right, 25mm) var(--print-margin-bottom, 25mm) var(--print-margin-left, 25mm);
+}
+
+@page :left {
+  margin-left: var(--print-margin-gutter-outer, var(--print-margin-left, 25mm));
+  margin-right: var(--print-margin-gutter-inner, var(--print-margin-right, 25mm));
+}
+
+@page :right {
+  margin-left: var(--print-margin-gutter-inner, var(--print-margin-left, 25mm));
+  margin-right: var(--print-margin-gutter-outer, var(--print-margin-right, 25mm));
+}
+
+@media print {
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: var(--print-font-size, 12pt);
+    line-height: var(--print-line-height, 1.5);
+    margin: 0 !important;
+    padding: 0 !important;
+    user-select: text !important;
+    overflow: visible !important;
+  }
+
+  /* Alles ausblenden außer dem aktiven Druckcontainer */
+  body > *:not(#miranovel-active-print-root) {
+    display: none !important;
+  }
+
+  #miranovel-active-print-root {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    background: transparent !important;
+    color: #000000 !important;
+  }
+
+  .miranovel-print-page {
+    box-sizing: border-box !important;
+    position: relative !important;
+    break-after: page !important;
+    page-break-after: always !important;
+    overflow: hidden !important;
+  }
+
+  .print-page-break {
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}
+
+/* Virtuelle Druckvorschau-Bögen (Print Preview Sheets) */
+.print-virtual-sheet {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.2s ease, min-height 0.2s ease;
+}
+
+.print-virtual-sheet.a4 {
+  width: 210mm;
+  min-height: 297mm;
+}
+
+.print-virtual-sheet.a5 {
+  width: 148mm;
+  min-height: 210mm;
+}
+
+.print-virtual-sheet.b5 {
+  width: 176mm;
+  min-height: 250mm;
+}
+
+.print-virtual-sheet.letter {
+  width: 215.9mm;
+  min-height: 279.4mm;
+}
+
+.print-virtual-sheet.custom {
+  width: var(--preview-custom-width, 210mm);
+  min-height: var(--preview-custom-height, 297mm);
+}
+
+.print-watermark-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  transform: rotate(-35deg);
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000000;
+  z-index: 10;
+}
+
+.print-line-numbered p {
+  position: relative;
+}

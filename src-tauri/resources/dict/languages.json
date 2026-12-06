@@ -1,0 +1,26 @@
+{
+  "languages": [
+    {
+      "code": "de-DE",
+      "name": "Deutsch",
+      "dictionary": "de/dilek_de.db",
+      "spellcheck": "de/de_DE",
+      "enabled": true
+    },
+    {
+      "code": "tr-TR",
+      "name": "Türkçe",
+      "dictionary": "tr/dilek_tr.db",
+      "spellcheck": "tr/tr_TR",
+      "enabled": true
+    },
+    {
+      "code": "en-US",
+      "name": "English",
+      "dictionary": "en/dilek_en.db",
+      "spellcheck": "en/en_US",
+      "enabled": true
+    }
+  ]
+}
+

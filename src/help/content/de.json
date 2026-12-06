@@ -1,0 +1,191 @@
+{
+  "language": "de",
+  "ui": {
+    "title": "MiraNovel Hilfe",
+    "search": "Hilfe durchsuchen",
+    "empty": "Keine Treffer",
+    "back": "Zurück",
+    "close": "Schließen",
+    "steps": "Schritte",
+    "availability": "Verfügbarkeit",
+    "ready": "Verfügbar",
+    "partial": "Teilweise / versionsabhängig",
+    "planned": "Geplant"
+  },
+  "categories": {
+    "start": "Erste Schritte",
+    "writing": "Schreiben",
+    "planning": "Planung",
+    "story": "Story Bible",
+    "output": "Ausgabe & Sicherheit",
+    "extras": "Zusatzmodule",
+    "settings": "Einstellungen"
+  },
+  "topics": [
+    {
+      "id": "getting-started",
+      "category": "start",
+      "status": "ready",
+      "title": "Erste Schritte",
+      "summary": "MiraNovel organisiert lange Schreibprojekte in einer übersichtlichen Arbeitsumgebung.",
+      "steps": [
+        "Erstelle ein neues Projekt über Datei oder den Startbildschirm.",
+        "Lege im Binder Kapitel und Szenen an und beginne im Editor zu schreiben."
+      ]
+    },
+    {
+      "id": "projects",
+      "category": "start",
+      "status": "partial",
+      "title": "Projekte öffnen und speichern",
+      "summary": "MiraNovel entwickelt das Einzeldateiformat .miranovel; ältere Projektordner bleiben relevant.",
+      "steps": [
+        "Öffne Projekte über die Projektverwaltung und prüfe, ob dein Format unterstützt wird.",
+        "Speichere mit Strg+S; die vollständige Containerintegration und Wiederherstellung werden noch ausgebaut."
+      ]
+    },
+    {
+      "id": "binder",
+      "category": "writing",
+      "status": "ready",
+      "title": "Binder: Kapitel und Szenen",
+      "summary": "Der Binder zeigt die Gliederung deines Projekts.",
+      "steps": [
+        "Wähle links ein Kapitel oder eine Szene aus.",
+        "Organisiere die Reihenfolge und verwende die zugehörigen Metadaten im Inspector."
+      ]
+    },
+    {
+      "id": "editor",
+      "category": "writing",
+      "status": "ready",
+      "title": "Texteditor und Formatierung",
+      "summary": "Im Editor schreibst und formatierst du deine Szenen mit TipTap.",
+      "steps": [
+        "Markiere Text für Formatierungen wie fett oder kursiv.",
+        "Verwende Strg+B und Strg+I; prüfe Schrift- und Ansichtsoptionen in der Werkzeugleiste."
+      ]
+    },
+    {
+      "id": "inspector",
+      "category": "writing",
+      "status": "ready",
+      "title": "Inspector und Metadaten",
+      "summary": "Der Inspector zeigt Details zur ausgewählten Szene, darunter Synopsis, Status und Notizen.",
+      "steps": [
+        "Wähle eine Szene im Binder.",
+        "Ergänze die Metadaten im rechten Inspector; verknüpfte Felder hängen vom Entwicklungsstand ab."
+      ]
+    },
+    {
+      "id": "planning",
+      "category": "planning",
+      "status": "ready",
+      "title": "Corkboard und Outliner",
+      "summary": "Corkboard zeigt Szenen als Karten; Outliner bietet eine tabellarische Gliederung.",
+      "steps": [
+        "Wechsle über die Ansichtssteuerung zur gewünschten Ansicht.",
+        "Nutze Karten für die Dramaturgie und Tabellen für Status und Struktur."
+      ]
+    },
+    {
+      "id": "characters",
+      "category": "story",
+      "status": "ready",
+      "title": "Figuren, Orte und Recherche",
+      "summary": "Figuren- und Ortsdossiers verwalten Hintergrundwissen zu deiner Geschichte.",
+      "steps": [
+        "Öffne die Bereiche Figuren, Weltenbau oder Recherche im Binder.",
+        "Pflege Namen, Eigenschaften, Schauplätze und Quellen zentral, statt sie mehrfach einzutragen."
+      ]
+    },
+    {
+      "id": "scene-intelligence",
+      "category": "story",
+      "status": "partial",
+      "title": "Scene Intelligence und Timeline",
+      "summary": "Die geplante Verzahnung von Szene, POV-Figur, Ort und Zeit entwickelt sich schrittweise.",
+      "steps": [
+        "Kontrolliere, welche Verknüpfungen deine installierte Version anbietet.",
+        "Prüfe erkannte Kontinuitätswarnungen manuell; sie sind Hinweise, keine gesicherten Fehler."
+      ]
+    },
+    {
+      "id": "export",
+      "category": "output",
+      "status": "ready",
+      "title": "Kompilieren, Export und Druck",
+      "summary": "Die Compile-Funktion stellt ausgewählte Manuskriptteile für Ausgabeformate zusammen.",
+      "steps": [
+        "Öffne Compile und wähle Inhalte sowie das gewünschte Format.",
+        "Kontrolliere die Vorschau; Format- und Exportoptionen variieren mit der Version."
+      ]
+    },
+    {
+      "id": "backups",
+      "category": "output",
+      "status": "partial",
+      "title": "Sicherungen und Wiederherstellung",
+      "summary": "Snapshots und Backups schützen frühere Textstände; Container-Crash-Recovery wird weiterentwickelt.",
+      "steps": [
+        "Erstelle vor größeren Änderungen eine Sicherung.",
+        "Teste Wiederherstellung an einer Kopie, nicht am einzigen Projektoriginal."
+      ]
+    },
+    {
+      "id": "lektorat",
+      "category": "extras",
+      "status": "available",
+      "title": "Lektorat",
+      "summary": "Integriertes Offline-Modul für Rechtschreibung, Grammatik und Stilprüfung.",
+      "steps": [
+        "Aktiviere die gewünschten Prüfungen in den Einstellungen unter Rechtschreibung oder Lektorat.",
+        "Übernimm Korrekturvorschläge nur nach eigener Prüfung; Textänderungen benötigen Bestätigung."
+      ]
+    },
+    {
+      "id": "tts",
+      "category": "extras",
+      "status": "planned",
+      "title": "Vorlesen und Figurenstimmen",
+      "summary": "Geplant ist eine offlinefähige Vorlesefunktion mit individuell zugeordneten Figurenstimmen.",
+      "steps": [
+        "Prüfe erst, ob deine Version bereits TTS-Steuerungen anbietet.",
+        "Automatische Dialogsprecher können mehrdeutig sein; bestätige Zuordnungen manuell."
+      ]
+    },
+    {
+      "id": "appearance",
+      "category": "settings",
+      "status": "partial",
+      "title": "Sprachen, Themes und Icons",
+      "summary": "Die UI unterstützt neun Sprachen und unterschiedliche Themes; zusätzliche Icon-Sets sind als Ausbau dokumentiert.",
+      "steps": [
+        "Ändere die Sprache in Einstellungen und prüfe die sofortige Übersetzung.",
+        "Wähle Theme oder Icon-Set nur, sofern die Option in deiner Version verfügbar ist."
+      ]
+    },
+    {
+      "id": "search",
+      "category": "writing",
+      "status": "ready",
+      "title": "Suchen und Ersetzen",
+      "summary": "Mit der Suche findest du Textstellen im Manuskript oder Projekt.",
+      "steps": [
+        "Öffne die Suchfunktion über die Benutzeroberfläche.",
+        "Prüfe Treffer und Ersetzungen sorgfältig, insbesondere bei projektweiten Änderungen."
+      ]
+    },
+    {
+      "id": "snapshots",
+      "category": "output",
+      "status": "ready",
+      "title": "Snapshots",
+      "summary": "Snapshots halten frühere Bearbeitungsstände eines Dokuments fest.",
+      "steps": [
+        "Öffne die Snapshot-Funktion der ausgewählten Szene.",
+        "Erstelle einen Stand vor umfangreichen Überarbeitungen und kontrolliere die Vergleichsansicht."
+      ]
+    }
+  ]
+}

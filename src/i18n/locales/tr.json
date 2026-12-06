@@ -1,0 +1,822 @@
+{
+  "app": {
+    "title": "MiraNovel",
+    "tagline": "Romanlar ve uzun metinler için profesyonel yazma stüdyosu",
+    "version": "v0.1.0"
+  },
+  "project": {
+    "new": "Yeni Proje",
+    "open": "Projeyi Aç",
+    "save": "Kaydet",
+    "saved": "Kaydedildi",
+    "saving": "Kaydediliyor...",
+    "saveError": "Kayıt Hatası",
+    "unsaved": "Kaydedilmedi",
+    "createTitle": "Yeni Roman Projesi Oluştur",
+    "namePlaceholder": "Romanınızın başlığı...",
+    "authorPlaceholder": "Yazar adı...",
+    "folderPlaceholder": "Kayıt yeri seçin...",
+    "createButton": "Proje Oluştur",
+    "close": "Kapat",
+    "cancel": "İptal",
+    "recent": "Son Açılanlar",
+    "selectProjectDir": "Proje klasörü seç (.miranovel)",
+    "selectParentDir": "Kayıt konumu seç"
+  },
+  "projectFile": {
+    "choose": "MiraNovel proje dosyası seç",
+    "selected": "Proje klasörü veya arşiv (*.miranovel):",
+    "placeholder": "Proje yolunu girin veya Gözat'a tıklayın...",
+    "chooseArchive": ".miranovel yedek arşivini seç (.zip)",
+    "chooseArchiveTooltip": "Paketlenmiş yedek arşivini (.zip) aç",
+    "openDescription": "Bir .miranovel proje klasörü seçin",
+    "importArchive": "Arşivi içe aktar",
+    "importArchiveBtn": "Arşiv (.zip)",
+    "browseFolderBtn": "Proje klasörü seç (.miranovel)",
+    "folderHint": "MiraNovel projeleri .miranovel uzantılı klasörlerdir (örn. „Kara Biber.miranovel“). Projenizi açmak için lütfen „Proje klasörü seç“ seçeneğini kullanın."
+  },
+  "binder": {
+    "title": "Dizin",
+    "newChapter": "Yeni Bölüm",
+    "newFolder": "Yeni Klasör",
+    "newScene": "Yeni Sahne",
+    "manuscript": "Taslak",
+    "research": "Araştırma & Notlar",
+    "trash": "Çöp Kutusu",
+    "empty": "Dizinde öge yok",
+    "rename": "Yeniden Adlandır (F2)",
+    "delete": "Çöp Kutusuna Taşı",
+    "restore": "Geri Yükle",
+    "permanentDelete": "Kalıcı Olarak Sil",
+    "confirmPermanentDelete": "„{{title}}“ kalıcı olarak silinsin mi?",
+    "addItemHere": "Buraya öge ekle",
+    "itemsCount": "öge",
+    "characters": "Karakterler & Kişiler",
+    "world": "Dünya Kurgusu & Mekânlar",
+    "confirmDeleteFolder": "„{{title}}“ klasörünü ve içindeki tüm ögeleri çöp kutusuna taşımak istiyor musunuz?"
+  },
+  "dashboard": {
+    "title": "Taslak & Proje Genel Bakışı",
+    "subtitle": "Taslak, yazma ilerlemesi ve hikaye ansiklopedisi için merkezi genel bakış",
+    "continueWriting": "Yazmaya Devam Et",
+    "backupActive": "Yedekleme Aktif",
+    "backupInactive": "Otomatik Yedekleme Yok",
+    "projectMetadata": "Proje Üstverileri & Temel Metrikler",
+    "author": "Yazar",
+    "authorNotSet": "Yazar belirtilmedi",
+    "novelProject": "Roman Taslağı",
+    "language": "Taslak Dili",
+    "createdAt": "Oluşturulma",
+    "updatedAt": "Son Güncelleme",
+    "estimatedNormpages": "Standart Sayfalar",
+    "estimatedBookpages": "Kitap Sayfaları",
+    "estimatedReadingTime": "Okuma Süresi",
+    "totalWords": "Toplam Kelime",
+    "targetGoal": "Hedef: {{target}} kelime",
+    "dailyTarget": "Günlük Hedef",
+    "streak": "{{count}} gün Seri 🔥",
+    "manuscriptScope": "Taslak Kapsamı",
+    "chaptersCount": "Bölüm",
+    "scenesInManuscript": "Sahneler",
+    "scenesInCompile": "derlemede",
+    "storyBible": "Hikaye Ansiklopedisi",
+    "storyBibleDesc": "Karakterler, mekanlar ve evren öğeleri",
+    "codexTotal": "Kayıtlar",
+    "atlasSummary": "Atlas & Hikaye Ansiklopedisi Özeti",
+    "keyCharacters": "Önemli Karakterler",
+    "noCharactersYet": "Henüz kodekste karakter bulunmuyor.",
+    "keyLocations": "Önemli Mekanlar",
+    "noLocationsYet": "Henüz dünyada mekan bulunmuyor.",
+    "scenesByStatus": "Duruma Göre Sahneler",
+    "recentScenes": "Son Düzenlenen Sahneler",
+    "noScenesYet": "Henüz taslakta sahne oluşturulmadı.",
+    "minutes": "dakika"
+  },
+  "editor": {
+    "placeholder": "Hikayenize buradan başlayın...",
+    "words": "kelime",
+    "chars": "karakter",
+    "normPages": "standart sayfa",
+    "saved": "Kaydedildi",
+    "saving": "Kaydediliyor...",
+    "unsaved": "Kaydedilmemiş değişiklikler",
+    "readTime": "Okuma süresi",
+    "min": "dk.",
+    "autoSave": "Otomatik kayıt devrede (1.5s)",
+    "noActiveDocument": "Etkin belge yok",
+    "contextMenu": {
+      "openLocation": "Mekânı aç: {{name}}",
+      "openCharacter": "Karakteri aç: {{name}}",
+      "openEntry": "Kaydı aç: {{name}}",
+      "addCharacter": "„{{name}}“ karakter olarak ekle",
+      "addLocation": "„{{name}}“ mekân olarak ekle",
+      "lookupDictionary": "Sözlükte ara",
+      "copy": "Kopyala"
+    }
+  },
+  "inspector": {
+    "title": "Denetçi",
+    "synopsis": "Özet",
+    "synopsisPlaceholder": "Bu sahnenin kısa özeti...",
+    "notes": "Notlar",
+    "notesPlaceholder": "Araştırma, düşünceler, fikirler...",
+    "status": "Durum",
+    "noStatus": "(Durum Yok)",
+    "label": "Etiket",
+    "noLabel": "(Etiket Yok)",
+    "targets": "Hedefler",
+    "targetWords": "Hedef kelime sayısı",
+    "language": "Belge Dili",
+    "modified": "Son Değişiklik",
+    "wordCount": "Kelime Sayısı",
+    "charCount": "Karakter Sayısı",
+    "dictionary": {
+      "title": "Sözlük",
+      "placeholder": "Kelime ara...",
+      "searchButton": "Ara",
+      "activeLanguage": "Aktif dil:",
+      "loading": "Sözlük taranıyor...",
+      "idioms": "Deyimler ve İfadeler",
+      "noResults": "„{{query}}“ için kayıt bulunamadı.",
+      "error": "Sözlük aramasında hata oluştu."
+    }
+  },
+  "views": {
+    "editor": "Editör",
+    "composite": "Birleşik",
+    "corkboard": "Mantar Pano",
+    "outliner": "Ana Hat",
+    "codex": "Kodeks",
+    "timeline": "Zaman Çizelgesi",
+    "dashboard": "Panel",
+    "trash": "Çöp Kutusu",
+    "sceneIntelligence": "Sahne Zekâsı"
+  },
+  "menu": {
+    "mainMenu": "Ana Menü",
+    "dictionaryManager": "Sözlük Yöneticisi",
+    "file": "Dosya",
+    "newProject": "Yeni Proje...",
+    "openProject": "Projeyi Aç...",
+    "importScrivener": "Scrivener Projesini İçe Aktar...",
+    "newText": "Yeni Belge",
+    "newFolder": "Yeni Klasör",
+    "save": "Kaydet",
+    "snapshot": "Anlık Görüntü Al",
+    "compile": "Derle ve Dışa Aktar",
+    "print": "Yazdır",
+    "exit": "Çıkış",
+    "edit": "Düzenle",
+    "undo": "Geri Al",
+    "redo": "Yinele",
+    "cut": "Kes",
+    "copy": "Kopyala",
+    "paste": "Yapıştır",
+    "search": "Projede Ara",
+    "commandCenter": "Komut Merkezi",
+    "view": "Görünüm",
+    "distractionFree": "Odaklanma Modu",
+    "typewriterMode": "Daktilo Modu",
+    "tools": "Yazma Araçları",
+    "sceneIntelligence": "Sahne Zekâsı",
+    "sceneIntelligenceContext": "Sahne Bağlamı ve Analizi",
+    "continuityCheck": "Süreklilik Kontrolü",
+    "storyBible": "Hikâye Rehberi (Bible)",
+    "characterManagement": "Karakter Yönetimi",
+    "worldLocations": "Mekânlar ve Evren Kurulumu",
+    "researchNotes": "Araştırma ve Alıntılar",
+    "project": "Proje",
+    "projectSettings": "Proje Ayarları",
+    "settings": "Ayarlar",
+    "toggleTheme": "Açık/Koyu Temayı Değiştir",
+    "help": "Yardım",
+    "guide": "Kılavuz ve Belgeler",
+    "shortcuts": "Klavye Kısayolları",
+    "about": "MiraNovel Hakkında"
+  },
+  "header": {
+    "toggleThemeLight": "Açık temaya geç",
+    "toggleThemeDark": "Koyu temaya geç",
+    "themes": "Temalar & Renk Paletleri",
+    "settings": "Ayarlar",
+    "commandCenter": "Komut Merkezi (Ctrl+K)",
+    "search": "Projeyi Ara (Ctrl+Shift+F)",
+    "stats": "Yazma İstatistikleri & Hız",
+    "snapshots": "Anlık Görüntüler (Ctrl+5)",
+    "royalty": "Telif & Baskı Maliyeti Hesaplayıcı (KDP / KDY)",
+    "cover": "Kapak Stüdyosu & Sırt Hesaplayıcı",
+    "compile": "Projeyi Derle & Dışa Aktar (Ctrl+Shift+E)",
+    "help": "Yardım & Dokümantasyon (F1)"
+  },
+  "trash": {
+    "title": "Çöp Kutusu",
+    "emptyTitle": "Çöp kutusu boş",
+    "emptyDesc": "Silinen belgeler, bölümler ve notlar burada saklanır ve her an geri yüklenebilir.",
+    "emptyAction": "Çöp Kutusunu Boşalt",
+    "confirmEmpty": "Çöp kutusundaki {{count}} ögeyi kalıcı olarak silmek istediğinizden emin misiniz?",
+    "confirmDelete": "„{{title}}“ ögesini kalıcı olarak silmek istiyor musunuz? Bu işlem geri alınamaz.",
+    "bannerText": "Bu belge çöp kutusunda bulunuyor",
+    "deletedAt": "Silinme tarihi",
+    "originalLocation": "Orijinal konum",
+    "overview": "Genel Bakış",
+    "restore": "Geri Yükle",
+    "permanentDelete": "Kalıcı olarak sil",
+    "noContent": "Metin içeriği bulunmuyor.",
+    "colFile": "Silinen Dosya",
+    "colLocation": "Orijinal Konum",
+    "colDate": "Silinme Tarihi ve Saati",
+    "colActions": "İşlemler",
+    "typeFolder": "Klasör",
+    "typeDocument": "Belge",
+    "rootLocation": "Kök Dizin",
+    "recent": "Az önce",
+    "itemsCount": "{{count}} silinmiş belge ve not",
+    "emptyCount": "Silinen öge yok"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "subtitle": "Dil, üslup denetimi, yapay zekâ servisleri ve görünümü yönetin",
+    "done": "Tamam",
+    "tabs": {
+      "general": "Genel",
+      "appearance": "Görünüm",
+      "ai": "YZ Asistanı",
+      "style": "Üslup Analizi",
+      "spell": "Yazım Denetimi",
+      "dict": "Yazar Sözlüğü",
+      "backup": "Yedekleme"
+    },
+    "general": {
+      "uiLanguage": "Arayüz Dili (UI)",
+      "uiLanguageDesc": "Menüler, düğmeler ve araç ipuçları için dili seçin.",
+      "projectLanguage": "Taslak & Proje Dili",
+      "projectLanguageDesc": "Heceleme, tırnak işaretleri ve yazım denetimi için dil.",
+      "smartQuotes": "Tipografik Tırnaklar (Akıllı Tırnak)",
+      "smartQuotesDesc": "Yazarken düz tırnakları otomatik olarak kitaba uygun tipografik tırnaklara dönüştürür.",
+      "fontScaling": "Dinamik Yazı Boyutu Ölçekleme",
+      "fontScalingDesc": "Okuma metin boyutunu ekrana göre yumuşakça ayarlar.",
+      "chapterOverview": "Kenar Bölüm Özeti",
+      "chapterOverviewDesc": "Geniş ekranlarda kenar çubuğunda bölüm haritasını gösterir."
+    },
+    "appearance": {
+      "classicThemes": "Klasik Temalar",
+      "classicThemesDesc": "Yazma atmosferinizi belirleyin.",
+      "themeFamilies": "Tema Aileleri",
+      "themeFamiliesDesc": "Önce renk ailesini, ardından açık/koyu modunu seçin.",
+      "colorMode": "Renk Modu",
+      "light": "Açık",
+      "dark": "Koyu",
+      "writingModes": "Yazma Modları",
+      "typewriterMode": "Daktilo Modu",
+      "typewriterModeDesc": "Aktif yazılan satırı dikey olarak ekranda ortalı tutar.",
+      "focusDimming": "Pasif Paragraf Karartması",
+      "focusDimmingDesc": "Odaklanmayı artırmak için etkin olmayan paragrafları hafifçe karartır."
+    },
+    "ai": {
+      "title": "YZ Sağlayıcıları & Arayüz Yapılandırması",
+      "desc": "Bulut servislerini veya Ollama / LM Studio ile tamamen gizli yerel modelleri seçin.",
+      "localBadge": "%100 yerel kayıt",
+      "apiKey": "API Anahtarı",
+      "endpoint": "Uç Nokta URL'si",
+      "model": "Model",
+      "modelPlaceholder": "Model adı girin...",
+      "testConnection": "Bağlantıyı Sına",
+      "testSuccess": "Bağlantı başarıyla kuruldu!",
+      "testError": "Sunucuya ulaşılamadı. Uç noktayı kontrol edin."
+    },
+    "style": {
+      "title": "Edebi Üslup Denetimi",
+      "desc": "Yazarken kelime tekrarlarını ve anlatım kusurlarını otomatik tespit edin.",
+      "repetitions": "Kelime Tekrar Tarayıcısı",
+      "repetitionsDesc": "Yakın mesafede (2–3 cümle içinde) farkında olmadan tekrarlanan sözcükleri vurgular.",
+      "fillers": "Dolgu Sözcük Tarayıcısı",
+      "fillersDesc": "Metnin edebi gücünü artırmak için klişe ve gereksiz dolgu sözcükleri işaretler."
+    },
+    "spell": {
+      "title": "Yazım Denetimi",
+      "offlineBadge": "%100 Çevrimdışı & Yerel",
+      "desc": "Veri aktarımı olmaksızın yerel sözlüklerle anlık yazım denetimi.",
+      "enable": "Yazım Denetimini Etkinleştir",
+      "enableDesc": "Bilinmeyen veya hatalı olabilecek kelimeleri kırmızıyla vurgular.",
+      "auto": "Yazarken Otomatik Denetim",
+      "autoDesc": "Yeni kelimeleri siz yazarken veya boşluğa bastığınızda anında denetler."
+    },
+    "dict": {
+      "title": "Yazarın Özel Sözlüğü",
+      "desc": "Kurgusal karakter adları, fantastik mekânlar veya terimler ekleyin; denetimlerde hata sayılmasın.",
+      "addWord": "Ekle",
+      "placeholder": "Yeni sözcük veya özel isim...",
+      "empty": "Henüz özel sözcük eklenmedi."
+    },
+    "backup": {
+      "title": "Tek Tıkla Proje Arşivi (.miranovel)",
+      "desc": "Karakterler, dünya tasarımı, araştırma kartları ve notlar dâhil tüm romanı tek bir dosyada yedekleyin.",
+      "exportTitle": "Projeyi Dışa Aktar",
+      "exportDesc": "Dropbox, Google Drive veya USB bellek için tam arşiv (.miranovel) oluşturur.",
+      "exportBtn": ".miranovel olarak indir",
+      "exportSuccess": "Kaydedildi!",
+      "restoreTitle": "Projeyi Geri Yükle",
+      "restoreDesc": "Bir .miranovel yedek dosyasından projeyi bütünüyle geri yükler.",
+      "restoreBtn": "Arşivi Yükle..."
+    }
+  },
+  "toolbar": {
+    "bold": "Kalın (Ctrl+B)",
+    "italic": "İtalik (Ctrl+I)",
+    "underline": "Altı Çizili (Ctrl+U)",
+    "strike": "Üstü Çizili",
+    "h1": "Bölüm Başlığı 1",
+    "h2": "Alt Başlık 2",
+    "quote": "Alıntı",
+    "list": "Madde İmleri",
+    "alignLeft": "Sola Hizala",
+    "alignCenter": "Ortala",
+    "alignRight": "Sağa Hizala",
+    "alignJustify": "İki Yana Yasla",
+    "selectFont": "Yazı Tipi Seç",
+    "typewriter": "Daktilo Kaydırma Aç/Kapat",
+    "composition": "Odaklanma Tam Ekranı"
+  },
+  "entities": {
+    "characters": "Karakterler & Figürler",
+    "charactersSubtitle": "Karakter Profili & Psikolojik Dosya",
+    "characterNamePlaceholder": "Karakter adı...",
+    "world": "Dünya İnşası & Mekanlar",
+    "worldSubtitle": "Dünya İnşası, Mekan & Atmosfer",
+    "worldTitlePlaceholder": "Mekan / Dünya unsuru adı...",
+    "research": "Araştırma & Notlar",
+    "researchSubtitle": "Araştırma Dosyası, Kaynaklar & Olgular",
+    "researchTitlePlaceholder": "Konu / Araştırma başlığı...",
+    "characterTabs": {
+      "profile": "Profil & Psikoloji",
+      "relations": "İlişkiler",
+      "bio": "Biyografi & Serbest Metin"
+    },
+    "roles": {
+      "protagonist": "🌟 Başkarakter",
+      "antagonist": "⚡ Karşıt Karakter",
+      "mentor": "🧙 Rehber / Mentor",
+      "supporting": "👥 Yan Karakter",
+      "other": "📌 Diğer"
+    },
+    "gender": "Cinsiyet",
+    "genders": {
+      "female": "Kadın",
+      "male": "Erkek",
+      "diverse": "Çeşitli / Diğer",
+      "unknown": "Belirtilmemiş / Bilinmiyor"
+    },
+    "species": "Tür / Köken",
+    "speciesPlaceholder": "Örn. İnsan, Elf, Android, Klon, Uzaylı...",
+    "age": "Yaş",
+    "agePlaceholder": "Örn. 38 yaş",
+    "occupation": "Meslek / Konum",
+    "occupationPlaceholder": "Örn. Başkomiser, Botanikçi",
+    "mark": "Belirgin Özellik / Görünüm",
+    "markPlaceholder": "Örn. Koyu trençkot, kaş üstü yara izi...",
+    "ttsTitle": "Sesli Okuma (TTS)",
+    "ttsDesc": "Bu karakterin diyalogları ve sesli okuma için ses ve hız ayarı.",
+    "ttsVoice": "Ses",
+    "ttsShowAllVoices": "Tüm sesleri göster",
+    "ttsVoiceAutoPrefix": "Otomatik:",
+    "ttsVoiceAutoGender": "cinsiyete göre",
+    "ttsSpeed": "Okuma hızı",
+    "ttsPreviewVoice": "Ses örneğini dinle",
+    "ttsPreviewTooltip": "Sistem ses sentezi ile ses önizleme",
+    "ttsStopVoice": "Durdur",
+    "ttsSampleDefault": "Merhaba, bu MiraNovel içindeki karakterim için bir ses örneğidir.",
+    "psychologyTitle": "Dramatik Öz & Psikoloji",
+    "wantLabel": "🎯 Want (Dışsal Hedef)",
+    "wantPlaceholder": "Karakter aktif olarak neye ulaşmak istiyor?",
+    "needLabel": "🌱 Need (İçsel Dönüşüm)",
+    "needPlaceholder": "Neyi öğrenmeli veya aşmalı?",
+    "flawLabel": "⚡ Flaw (En Büyük Zaaf)",
+    "flawPlaceholder": "Derin güvensizlik, kibir, dürtüsellik",
+    "fearLabel": "😱 Fear (En Büyük Korku)",
+    "fearPlaceholder": "Kontrol kaybı, ihanet, başarısızlık",
+    "traitsTitle": "Karakter Özellikleri & Etiketler",
+    "traitPlaceholder": "Yeni özellik (örn. sadık, alaycı, hırslı)...",
+    "bioLabel": "Biyografi, Geçmiş & Notlar",
+    "bioPlaceholder": "Ayrıntılı biyografi, köken, dönüm noktaları...",
+    "networkTitle": "İlişki Ağı",
+    "newRelation": "Yeni İlişki",
+    "noRelations": "Henüz ilişki eklenmedi. 'Yeni İlişki'ye tıklayın.",
+    "targetNamePlaceholder": "İlgili kişi adı...",
+    "relationTypePlaceholder": "İlişki türü (örn. Can Düşmanı, Kardeş)",
+    "relationDescPlaceholder": "İlişki ayrıntıları, çatışma veya ittifak...",
+    "worldCategories": {
+      "location": "📍 Mekan / Sahne",
+      "faction": "🏛️ Fraksiyon / Tarikat",
+      "magic": "✨ Büyü / Teknoloji",
+      "lore": "📜 Kültür & Tarih",
+      "era": "⏳ Çağ & Dönem"
+    },
+    "worldTabs": {
+      "profile": "Profil & Atmosfer",
+      "notes": "Açıklama & Dünya Notları"
+    },
+    "locationType": "Tür / Tip",
+    "locationTypes": {
+      "indoor": "İç Mekan (Bina, Zindan, Salon)",
+      "settlement": "Yerleşim (Şehir, Köy, Liman)",
+      "landscape": "Doğal Çevre (Dağ, Orman, Nehir)",
+      "realm": "Diyar / Bölge / Ülke",
+      "celestial": "Kozmik / Paralel Boyut"
+    },
+    "accessibility": "Erişilebilirlik",
+    "accessTypes": {
+      "public": "🌍 Halka Açık",
+      "private": "🏠 Özel Mülk",
+      "restricted": "🔒 Kısıtlı / Yasak Bölge",
+      "secret": "👁️ Çok Gizli / Saklı"
+    },
+    "rulerOrOwner": "Hükümdar / Sahip",
+    "rulerOrOwnerPlaceholder": "Örn. Senato, Lonca, Arthur Amca",
+    "dangerLevel": "Tehlike Seviyesi / Tehdit",
+    "dangerSafe": "0% Huzurlu / Güvenli",
+    "dangerMedium": "50% Tehlikeli",
+    "dangerDeadly": "100% Ölümcül / Düşmanca",
+    "atmosphere": "Atmosfer & Duyusal Algılar",
+    "atmospherePlaceholder": "Burası nasıl kokuyor? Nemli tuğla, sis, gaz lambası...",
+    "secrets": "Sırlar & Gizli Nitelikler",
+    "secretsPlaceholder": "Gizli geçitler, kadim efsaneler...",
+    "worldNotesLabel": "Ayrıntılı Açıklama & Notlar",
+    "worldNotesPlaceholder": "Tarihsel arka plan, mimari, yasalar...",
+    "researchStatus": {
+      "draft": "📝 Taslak / Açık",
+      "to_check": "🔍 İncelenecek",
+      "verified": "✅ Doğrulandı"
+    },
+    "researchTabs": {
+      "sources": "Kaynaklar & Temel Çıkarımlar",
+      "notes": "Özetler & Tam Metin Notları"
+    },
+    "sourceType": "Kaynak Türü",
+    "sourceTypes": {
+      "web": "🌐 Web Sitesi / Çevrimiçi Makale",
+      "book": "📖 Uzmanlık Kitabı / Monografi",
+      "interview": "🎙️ Röportaj / Görgü Tanığı",
+      "paper": "📄 Araştırma / Makale",
+      "archive": "🏛️ Arşiv / Özgün Belge",
+      "other": "📌 Diğer Kaynak"
+    },
+    "sourceUrlOrRef": "Kaynak / Referans / URL",
+    "sourceUrlOrRefPlaceholder": "https://... veya Kitap, Cilt, Sayfa 42",
+    "authorOrOrigin": "Yazar / Yayıncı / Uzman",
+    "authorOrOriginPlaceholder": "Örn. Prof. Dr. Örnek, Hamburg Arşivi",
+    "publicationDate": "Yayın Yılı / Tarih",
+    "publicationDatePlaceholder": "Örn. 1888 veya Mayıs 2024",
+    "keyTakeaway": "Roman İçin Temel Çıkarım & Sonuç",
+    "keyTakeawayPlaceholder": "Sahnelerde doğrudan kullanılan kilit gerçek nedir?",
+    "researchTags": "Konu Etiketleri",
+    "researchTagPlaceholder": "Yeni etiket (örn. adli tıp, liman polisi, zehir)...",
+    "researchNotesLabel": "Alıntılar, Notlar & Tam Metinler",
+    "researchNotesPlaceholder": "Araştırma tam metni, alıntılar...",
+    "duplicateRelationWarning": "Bu karakter ilişki ağında zaten mevcut.",
+    "selectCharacter": "– Karakter seçin –",
+    "charactersOverviewTitle": "Karakterlere Genel Bakış",
+    "charactersOverviewEmpty": "Henüz karakter oluşturulmadı.",
+    "noTraits": "Henüz özellik eklenmedi.",
+    "targetMissing": "Karakter artık mevcut değil",
+    "duplicateRelationHint": "Bu karakterle zaten başka bir ilişki mevcut.",
+    "targetFreeNamePlaceholder": "Serbest İsim",
+    "incomingRelations": "Gelen İlişkiler",
+    "selectTargetCharacterAria": "Hedef karakteri seçin",
+    "relationTypeSelectAria": "İlişki türünü seçin",
+    "role": "Karakter Rolü",
+    "relations": {
+      "friend": "Dost / Müttefik",
+      "rival": "Rakip",
+      "enemy": "Düşman",
+      "family": "Aile / Akraba",
+      "lover": "Sevgili / Eş",
+      "mentor": "Usta / Akıl Hocası",
+      "colleague": "Meslektaş / Yoldaş",
+      "custom": "Özel..."
+    }
+  },
+  "common": {
+    "add": "Ekle",
+    "remove": "Kaldır",
+    "collapse": "Daralt",
+    "expand": "Genişlet",
+    "browse": "Gözat",
+    "browseFolder": "Proje klasörü seç",
+    "browseFolders": "Klasör seç",
+    "archiveFile": "Arşiv",
+    "cancel": "İptal",
+    "reset": "Sıfırla",
+    "loading": "Yükleniyor..."
+  },
+  "tooltip": {
+    "save": {
+      "title": "Kaydet",
+      "description": "Mevcut belgeyi ve projeyi diske kaydeder."
+    },
+    "compile": {
+      "title": "Derle & Dışa Aktar",
+      "description": "Taslağı yayınevi (standart sayfa), baskı veya e-kitap için biçimlendirir."
+    },
+    "print": {
+      "title": "Baskı Stüdyosu",
+      "description": "Standart sayfalar ve prova baskısı için MiraNovel Baskı Stüdyosunu açar."
+    },
+    "snapshot": {
+      "title": "Enstantane Al",
+      "description": "Geçerli metin durumunu görsel kelime farklarıyla sabitler."
+    },
+    "search": {
+      "title": "Proje Arama",
+      "description": "Tüm bölümleri, sahneleri ve notları FTS5 ile arar."
+    },
+    "commandCenter": {
+      "title": "Komut Merkezi",
+      "description": "Tüm eylemlere ve belgelere evrensel hızlı erişim."
+    },
+    "stats": {
+      "title": "İstatistikler & Zamanlayıcı",
+      "description": "Günlük kelime hedefleri ve Pomodoro yazma zamanlayıcısı."
+    },
+    "royalty": {
+      "title": "Telif Hesaplayıcı",
+      "description": "KDP ve perakende için baskı maliyetlerini ve telifleri hesaplar."
+    },
+    "cover": {
+      "title": "Kapak & Sırt",
+      "description": "Kitap sırt kalınlığını hesaplar ve KDP uyumlu baskı kapağı üretir."
+    },
+    "themeToggle": {
+      "title": "Temayı Değiştir",
+      "description": "Açık ve koyu tema arasında geçiş yapar."
+    },
+    "themeModal": {
+      "title": "Tema Galerisi",
+      "description": "Yazarlar için özel olarak tasarlanmış 12 renk teması arasından seçim yapın."
+    },
+    "distractionFree": {
+      "title": "Odaklanma Modu",
+      "description": "Maksimum yazma odağı için tüm menüleri ve panelleri gizler."
+    },
+    "typewriter": {
+      "title": "Daktilo Modu",
+      "description": "Yazılan satırı her zaman dikey olarak ekranda ortalar."
+    },
+    "addText": {
+      "title": "Yeni Sahne",
+      "description": "Mevcut konuma yeni bir metin belgesi ekler."
+    },
+    "addFolder": {
+      "title": "Yeni Bölüm",
+      "description": "Binder yapısına yeni bir bölüm klasörü ekler."
+    },
+    "bold": {
+      "title": "Kalın",
+      "description": "Seçili metni kalın yapar."
+    },
+    "italic": {
+      "title": "İtalik",
+      "description": "Seçili metni italik yapar."
+    },
+    "underline": {
+      "title": "Altı Çizili",
+      "description": "Seçili metnin altını çizer."
+    },
+    "strike": {
+      "title": "Üstü Çizili",
+      "description": "Seçili metnin üstünü çizer."
+    },
+    "h1": {
+      "title": "Başlık 1",
+      "description": "Paragrafı ana bölüm başlığı olarak biçimlendirir."
+    },
+    "h2": {
+      "title": "Başlık 2",
+      "description": "Paragrafı alt başlık olarak biçimlendirir."
+    },
+    "quote": {
+      "title": "Alıntı",
+      "description": "Paragrafı vurgulanmış alıntı bloğu yapar."
+    },
+    "bulletList": {
+      "title": "Madde İşaretli Liste",
+      "description": "Madde işaretli liste oluşturur."
+    },
+    "alignLeft": {
+      "title": "Sola Hizala",
+      "description": "Paragrafı sol kenar boşluğuna hizalar."
+    },
+    "alignCenter": {
+      "title": "Ortala",
+      "description": "Paragrafı yatay olarak ortalar."
+    },
+    "alignRight": {
+      "title": "Sağa Hizala",
+      "description": "Paragrafı sağ kenar boşluğuna hizalar."
+    },
+    "alignJustify": {
+      "title": "İki Yana Yasla",
+      "description": "Metni iki kenara eşit şekilde yaslar."
+    },
+    "fontPicker": {
+      "title": "Yazı Tipi Seç",
+      "description": "Sistem yazı tipleri arasından canlı önizleme ile seçer."
+    },
+    "binder": {
+      "title": "Binder Yapısı",
+      "description": "Tüm belgelerin ve klasörlerin hiyerarşik ağaç görünümü."
+    },
+    "inspector": {
+      "title": "Denetçi",
+      "description": "Mevcut sahnenin meta verileri, notları, özeti, durumu ve etiketleri."
+    },
+    "scrivener": {
+      "title": "Scrivener İçe Aktar",
+      "description": "Binder yapısı ve metinlerle bir .scriv projesini içe aktarır."
+    },
+    "settings": {
+      "title": "Ayarlar",
+      "description": "Genel yapılandırma, yedeklemeler ve görünümü düzenleyin."
+    },
+    "composition": {
+      "title": "Odaklanma Modu",
+      "description": "Arayüz kalabalığı olmadan dikkat dağıtmayan tam ekran yazma."
+    },
+    "rename": {
+      "title": "Yeniden Adlandır",
+      "description": "Belge veya klasörün adını değiştirin."
+    },
+    "delete": {
+      "title": "Çöp Kutusuna Taşı",
+      "description": "Öğeyi proje çöp kutusuna taşır."
+    },
+    "restore": {
+      "title": "Geri Yükle",
+      "description": "Belgeyi orijinal konumuna geri yükler."
+    },
+    "permanentDelete": {
+      "title": "Kalıcı Olarak Sil",
+      "description": "Belgeyi projeden geri alınamaz şekilde siler."
+    }
+  },
+  "compile": {
+    "modalTitle": "Projeyi Derle ve Dışa Aktar",
+    "modalSubtitle": "Taslağınızı yayınevi, baskı veya e-kitap için biçimlendirip dışa aktarın",
+    "formatAndPreset": "Çıktı Biçimi ve Önayarı",
+    "outputFileFormat": "Dosya Çıktı Türü",
+    "formatPdf": "PDF Baskı Sürümü (.pdf)",
+    "formatTypst": "Typst Kaynak Kodu (.typ)",
+    "metadata": "Meta Veriler",
+    "bookTitle": "Kitap Başlığı",
+    "subtitle": "Alt Başlık",
+    "author": "Yazar",
+    "authorPlaceholder": "Örn. Ahmet Yılmaz",
+    "language": "Dil",
+    "year": "Yıl",
+    "authorMissingWarning": "Yazar belirtilmezse meta verilerde boş kalır.",
+    "titleRequired": "Kitap başlığı zorunludur.",
+    "languageRequired": "E-kitaplar (EPUB) için dil belirtilmelidir.",
+    "layoutAndSections": "Düzen ve Bölümler",
+    "sceneSeparator": "Sahne Ayırıcı",
+    "onlyIncludedInCompile": "Yalnızca 'Derlemeye Dahil Et' işaretli dizin ögeleri",
+    "appendDate": "Dosya adına tarih ekle",
+    "exportTargetFolder": "Dışa Aktarma Hedef Klasörü",
+    "exportTargetFolderOptional": "Dışa aktarma hedef klasörü (isteğe bağlı)",
+    "exportDirOptionalHint": "Kayıt konumu dışa aktarma sırasında dosya iletişim kutusunda seçilir.",
+    "saveDialogTitle": "El yazmasını dışa aktar",
+    "exportDirEmpty": "Lütfen bir dışa aktarma hedef klasörü belirtin.",
+    "exportDirRelative": "Yol mutlak olmalıdır (örn. /home/... veya C:\\...).",
+    "exportDirInvalidChars": "Yol geçersiz karakterler içeriyor.",
+    "pickerUnavailable": "Tarayıcıda klasör seçimi kullanılamıyor. Lütfen yolu elle girin.",
+    "pickerFailed": "Klasör seçici açılamadı.",
+    "quickDirUnavailable": "Sistem klasörü belirlenemedi.",
+    "confirmOverwrite": "“{{file}}” bu klasörde zaten mevcut. Üzerine yazılsın mı?",
+    "revealInFolder": "Klasörde Göster",
+    "rtfFormatNoticeTitle": "RTF Standart Biçimi",
+    "rtfFormatNoticeDesc": "Standart paragraf girintileri, iki yana yaslama ve sayfa numaralandırması ile evrensel Zengin Metin Biçiminde (.rtf) dışa aktarır. Microsoft Word, LibreOffice, Papyrus Autor ve Scrivener ile uyumludur.",
+    "markdownPreviewNote": "İşlenmiş görünüm. Dışa aktarılan dosya saf Markdown metni içerir.",
+    "quickSelect": "Hızlı seçim",
+    "quickProject": "Proje",
+    "quickDesktop": "Masaüstü",
+    "quickDownloads": "İndirilenler",
+    "browse": "Gözat",
+    "browseTooltip": "Dosya sisteminde klasör seçin",
+    "targetFile": "Hedef Dosya",
+    "realtimePreview": "Canlı Önizleme",
+    "firstChapters": "İlk {{count}} bölüm",
+    "updatingPreview": "Önizleme güncelleniyor...",
+    "noData": "Veri bulunamadı.",
+    "previewError": "Önizleme oluşturma hatası",
+    "exportSuccess": "{{path}} konumuna başarıyla dışa aktarıldı",
+    "exportError": "Dışa aktarma hatası",
+    "invalidExportPath": "Geçersiz veya boş hedef dizin",
+    "totalScope": "Toplam hacim: {{words}} kelime (yaklaşık {{pages}} sayfa)",
+    "approxPages": "yaklaşık {{pages}} sayfa",
+    "exportNow": "Şimdi Dışa Aktar",
+    "exporting": "Dışa aktarılıyor...",
+    "pickFolderTitle": "Taslak dışa aktarımı için hedef klasör seçin",
+    "errors": {
+      "noPermission": "Hedef klasör için yazma izni yok.",
+      "fileLocked": "Hedef dosya başka bir programda açık. Lütfen kapatıp tekrar deneyin.",
+      "notFound": "Hedef klasör mevcut değil.",
+      "diskFull": "Sürücüde yeterli alan yok."
+    },
+    "presets": {
+      "normseiteTitle": "Standart Taslak Sayfası",
+      "normseiteDesc": "Standart taslak sayfası: 30 satır à 60 vuruş, Courier 12 pt",
+      "paperbackTitle": "Karton Kapak (KDP / Baskı)",
+      "paperbackDesc": "Kitap kalitesinde Typst dizgisi, ayna kenar boşlukları ve tireleme",
+      "epubTitle": "E-Kitap (EPUB 3)",
+      "epubDesc": "Tolino, Apple Books ve Kindle KDP için akışkan e-kitap",
+      "markdownTitle": "Saf Markdown",
+      "markdownDesc": "Bölüm başlıkları ve sahne ayırıcıları içeren yapılandırılmış metin",
+      "rtfTitle": "RTF Taslak",
+      "rtfDesc": "Standart taslak sayfaları ve editör değişimi için Zengin Metin Biçimi (Word, LibreOffice, Papyrus)"
+    }
+  },
+  "intelligence": {
+    "statusConflictTitle": "Durum Çelişkisi",
+    "emptyContentWarning": "Sahne tamamlandı olarak işaretlenmiş, ancak yalnızca {{words}} kelime içeriyor.",
+    "statusConflictSuggestion": "Durumu 'Devam Ediyor' olarak değiştirin veya metni tamamlayın.",
+    "povConflictTitle": "Bakış Açısı Uyuşmazlığı (POV)",
+    "povMismatch": "POV karakteri „{{name}}“ bu sahne metninde geçmiyor.",
+    "povOkTitle": "Bakış Açısı Karakteri (POV)",
+    "povConfirmed": "„{{name}}“ sahneye liderlik ediyor.",
+    "povConfirmedNotice": "„{{name}}“ sahneye liderlik ediyor (isim anılmadan birinci tekil şahıs anlatımı da desteklenir).",
+    "charactersFound": "Metinde {{count}} karakter tespit edildi.",
+    "noCharactersMentioned": "Sahne metninde bilinen hikâye karakteri bulunamadı.",
+    "locationsFound": "{{count}} mekan tespit edildi: {{names}}.",
+    "noLocationsMentioned": "Sahne metninde bilinen bir mekan geçmiyor.",
+    "synopsisPresent": "Sahne özeti mevcut.",
+    "synopsisRecommended": "Sahne {{words}} kelime içeriyor ancak taslak planı için henüz özeti yok.",
+    "synopsisSuggestion": "Müfettişte sahne için kısa bir özet girin.",
+    "assignedCharacters": "Atanmış Karakterler",
+    "detectedCharacters": "Metinde Tespit Edilen Karakterler",
+    "confirmAndAssign": "Onayla",
+    "assignCharacter": "Karakter ata...",
+    "noAssignedCharacters": "Bu sahneye henüz manuel karakter atanmadı.",
+    "noDetectedCharacters": "Sahne metninde başka bilinen karakter tespit edilmedi.",
+    "assignedLocations": "Atanmış Mekânlar",
+    "detectedLocations": "Tespit Edilen Mekânlar",
+    "noAssignedLocations": "Henüz mekân atanmadı.",
+    "sceneNavigation": "Sahne Gezintisi",
+    "previousScene": "Önceki Sahne",
+    "nextScene": "Sonraki Sahne",
+    "noPreviousScene": "Müsveddedeki ilk sahne",
+    "noNextScene": "Müsveddedeki son sahne",
+    "scenePosition": "Sahne {{current}} / {{total}}",
+    "continuityReport": "Süreklilik ve Tutarlılık Kontrolü",
+    "noIssuesFound": "Tüm süreklilik kontrolleri başarıyla tamamlandı. Çelişki bulunamadı.",
+    "errorsCount": "{{count}} Hata",
+    "warningsCount": "{{count}} Uyarı",
+    "hintsCount": "{{count}} İpucu",
+    "suggestion": "Önerilen Düzeltme",
+    "affectedScenes": "Etkilenen Sahneler",
+    "viewInCodex": "Codex'te Aç",
+    "storyTimeContext": "Hikâye Zamanı",
+    "noStoryTime": "Zaman damgası yok",
+    "chapter": "Bölüm",
+    "invalidCharRefTitle": "Geçersiz Karakter Referansı",
+    "invalidPovRefDesc": "Atanan POV karakteri (ID: {{id}}) artık Codex'te mevcut değil.",
+    "invalidCharRefDesc": "Atanan karakter (ID: {{id}}) hikâye rehberinden silinmiş.",
+    "invalidLocRefTitle": "Geçersiz Mekân Referansı",
+    "invalidLocRefDesc": "Mekân (ID: {{id}}) evren veri tabanında bulunamadı.",
+    "invalidRefSuggestion": "Müfettişteki bağlantıyı güncelleyin veya Codex'te kaydı yeniden oluşturun.",
+    "missingPovTitle": "POV Karakteri Tanımlanmamış",
+    "missingPovDesc": "Bu sahne için henüz bir bakış açısı karakteri atanmadı.",
+    "missingPovSuggestion": "Müfettiş panelinden POV karakterini seçin.",
+    "missingSettingTitle": "Mekân Tanımlanmamış",
+    "missingSettingDesc": "Sahneye henüz belirlenmiş bir mekân atanmadı.",
+    "missingSettingSuggestion": "Evren veri tabanından sahneye bir mekân atayın.",
+    "povNotInConfirmedTitle": "POV Karakteri Atanmışlar Listesinde Yok",
+    "povNotInConfirmedDesc": "„{{name}}“ POV olarak belirlenmiş ancak bu sahnenin atanmış karakterler listesinde yer almıyor.",
+    "addPovToConfirmedSuggestion": "POV karakterini atanmış karakterler listesine ekleyin.",
+    "charactersPresentSummary": "{{confirmed}} karakter onaylandı, {{detected}} metinde tespit edildi.",
+    "simultaneousPresenceTitle": "Karakter Varlık Çakışması (Eşzamanlılık)",
+    "simultaneousPresenceDesc": "„{{character}}“ aynı anda „{{sceneA}}“ ({{locA}}) ve „{{sceneB}}“ ({{locB}}) sahnelerinde bulunuyor.",
+    "simultaneousPresenceSuggestion": "Hikâye zaman çizelgesini veya sahnelerden birinin mekânını ayarlayın."
+  },
+  "font": {
+    "pickerTitle": "Yazı tipini seç ve önizle",
+    "searchPlaceholder": "Yazı tipi ara...",
+    "fontsAvailable": "{{count}} yazı tipi mevcut",
+    "escToClose": "Kapatmak için ESC",
+    "noFontFound": "„{{query}}“ için yazı tipi bulunamadı.",
+    "sampleText": "Pijamalı hasta, yağız şoföre çabucak güvendi • 123"
+  },
+  "startup": {
+    "actionOpen": "Projeyi Aç",
+    "actionOpenDesc": "Mevcut .miranovel klasörünü aç"
+  },
+  "about": {
+    "title": "MiraNovel Hakkında",
+    "subtitle": "Uygulama bilgileri",
+    "intro": "MiraNovel, yazarların hikâyelerini, fikirlerini ve hayal güçlerini hayata geçirmelerine yardımcı olmak için tasarlanmış modern bir yaratıcı yazarlık uygulamasıdır.",
+    "mission": "Edebiyata, yaratıcılığa ve sadeliğe duyulan tutkuyla geliştirilen MiraNovel, yazarların karakterlerini geliştirebileceği, hikâyelerini düzenleyebileceği ve en önemli şeye — yazmaya — odaklanabileceği ilham verici bir alan sunar.",
+    "visionTitle": "Vizyonumuz",
+    "vision": "Yaratıcı yazarlığı daha sezgisel, keyifli ve herkes için erişilebilir kılmak.",
+    "creator": "Tasarlayan ve geliştiren",
+    "copyright": "© 2026 MiraNovel. Tüm hakları saklıdır.",
+    "madeWith": "Yazma tutkusuyla yapıldı.",
+    "close": "Kapat"
+  }
+}

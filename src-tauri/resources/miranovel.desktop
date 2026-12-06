@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=MiraNovel
+GenericName=Roman-Schreibprogramm
+GenericName[de]=Roman-Schreibprogramm
+GenericName[en]=Novel Writing Software
+Comment=Professionelles Schreibprogramm für Romane und Manuskripte
+Comment[de]=Professionelles Schreibprogramm für Romane und Manuskripte
+Comment[en]=Professional writing software for novels and manuscripts
+Exec=miranovel %F
+Icon=miranovel
+Terminal=false
+Categories=Office;WordProcessor;Publishing;
+MimeType=application/x-miranovel-project;
+Keywords=novel;writing;manuscript;book;author;scrivener;
+StartupNotify=true
+StartupWMClass=MiraNovel

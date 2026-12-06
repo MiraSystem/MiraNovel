@@ -1,0 +1,191 @@
+{
+  "language": "fr",
+  "ui": {
+    "title": "Aide MiraNovel",
+    "search": "Rechercher dans l’aide",
+    "empty": "Aucun résultat",
+    "back": "Retour",
+    "close": "Fermer",
+    "steps": "Étapes",
+    "availability": "Disponibilité",
+    "ready": "Disponible",
+    "partial": "Partiel / selon la version",
+    "planned": "Prévu"
+  },
+  "categories": {
+    "start": "Premiers pas",
+    "writing": "Écriture",
+    "planning": "Planification",
+    "story": "Univers du récit",
+    "output": "Sortie et sécurité",
+    "extras": "Modules",
+    "settings": "Paramètres"
+  },
+  "topics": [
+    {
+      "id": "getting-started",
+      "category": "start",
+      "status": "ready",
+      "title": "Premiers pas",
+      "summary": "MiraNovel organise les longs projets d’écriture dans un espace de travail.",
+      "steps": [
+        "Créez un projet depuis Fichier ou l’écran d’accueil.",
+        "Ajoutez des chapitres et des scènes dans le classeur, puis écrivez dans l’éditeur."
+      ]
+    },
+    {
+      "id": "projects",
+      "category": "start",
+      "status": "partial",
+      "title": "Ouvrir et enregistrer",
+      "summary": "Le format monofichier .miranovel est en cours de développement; les anciens dossiers restent importants.",
+      "steps": [
+        "Ouvrez le projet depuis la gestion des projets et vérifiez le format.",
+        "Enregistrez avec Ctrl+S ; l’intégration et la récupération sont encore en cours."
+      ]
+    },
+    {
+      "id": "binder",
+      "category": "writing",
+      "status": "ready",
+      "title": "Classeur : chapitres et scènes",
+      "summary": "Le classeur affiche la structure du projet.",
+      "steps": [
+        "Sélectionnez un chapitre ou une scène à gauche.",
+        "Organisez l’ordre et modifiez les métadonnées dans l’Inspecteur."
+      ]
+    },
+    {
+      "id": "editor",
+      "category": "writing",
+      "status": "ready",
+      "title": "Éditeur et mise en forme",
+      "summary": "Rédigez et mettez en forme les scènes dans TipTap.",
+      "steps": [
+        "Sélectionnez du texte pour le gras ou l’italique.",
+        "Utilisez Ctrl+B et Ctrl+I, puis les options de police et de vue."
+      ]
+    },
+    {
+      "id": "inspector",
+      "category": "writing",
+      "status": "ready",
+      "title": "Inspecteur et métadonnées",
+      "summary": "L’Inspecteur affiche le résumé, l’état et les notes de la scène.",
+      "steps": [
+        "Sélectionnez une scène dans le classeur.",
+        "Modifiez les métadonnées à droite ; certains liens dépendent de la version."
+      ]
+    },
+    {
+      "id": "planning",
+      "category": "planning",
+      "status": "ready",
+      "title": "Corkboard et Outliner",
+      "summary": "Corkboard affiche des fiches de scènes ; Outliner une liste structurée.",
+      "steps": [
+        "Changez de vue avec les commandes d’affichage.",
+        "Utilisez les fiches pour l’intrigue et le tableau pour la structure."
+      ]
+    },
+    {
+      "id": "characters",
+      "category": "story",
+      "status": "ready",
+      "title": "Personnages, lieux et recherche",
+      "summary": "Les dossiers conservent les informations sur les personnages et lieux.",
+      "steps": [
+        "Ouvrez Personnages, Univers ou Recherche dans le classeur.",
+        "Centralisez noms, caractéristiques, lieux et sources."
+      ]
+    },
+    {
+      "id": "scene-intelligence",
+      "category": "story",
+      "status": "partial",
+      "title": "Scene Intelligence et chronologie",
+      "summary": "Les liens entre scène, point de vue, lieu et temps évoluent progressivement.",
+      "steps": [
+        "Vérifiez les liens disponibles dans votre version.",
+        "Contrôlez les alertes de cohérence ; elles ne prouvent pas une erreur."
+      ]
+    },
+    {
+      "id": "export",
+      "category": "output",
+      "status": "ready",
+      "title": "Compilation, export et impression",
+      "summary": "Compile assemble les parties sélectionnées du manuscrit.",
+      "steps": [
+        "Ouvrez Compile et choisissez les sections et le format.",
+        "Contrôlez l’aperçu ; les options dépendent de la version."
+      ]
+    },
+    {
+      "id": "backups",
+      "category": "output",
+      "status": "partial",
+      "title": "Sauvegardes et récupération",
+      "summary": "Les instantanés et sauvegardes conservent les versions ; la récupération évolue encore.",
+      "steps": [
+        "Sauvegardez avant de grandes modifications.",
+        "Testez la restauration sur une copie, jamais sur l’unique original."
+      ]
+    },
+    {
+      "id": "lektorat",
+      "category": "extras",
+      "status": "available",
+      "title": "Correction (Lektorat)",
+      "summary": "Module hors ligne intégré pour l’orthographe, la grammaire et le style.",
+      "steps": [
+        "Activez les vérifications souhaitées dans les paramètres.",
+        "Examinez chaque suggestion avant de confirmer une modification."
+      ]
+    },
+    {
+      "id": "tts",
+      "category": "extras",
+      "status": "planned",
+      "title": "Lecture vocale et voix des personnages",
+      "summary": "La lecture hors ligne avec une voix par personnage est prévue.",
+      "steps": [
+        "Vérifiez si votre version propose déjà la lecture.",
+        "La détection du locuteur peut se tromper ; vérifiez les attributions."
+      ]
+    },
+    {
+      "id": "appearance",
+      "category": "settings",
+      "status": "partial",
+      "title": "Langues, thèmes et icônes",
+      "summary": "L’interface offre neuf langues et des thèmes ; d’autres icônes sont envisagées.",
+      "steps": [
+        "Changez la langue dans Paramètres.",
+        "Choisissez thèmes et icônes selon les options de votre version."
+      ]
+    },
+    {
+      "id": "search",
+      "category": "writing",
+      "status": "ready",
+      "title": "Rechercher et remplacer",
+      "summary": "La recherche retrouve du texte dans une scène ou un projet.",
+      "steps": [
+        "Ouvrez la recherche depuis l’interface.",
+        "Vérifiez les remplacements, surtout dans tout le projet."
+      ]
+    },
+    {
+      "id": "snapshots",
+      "category": "output",
+      "status": "ready",
+      "title": "Instantanés",
+      "summary": "Les instantanés gardent les versions antérieures.",
+      "steps": [
+        "Ouvrez les instantanés de la scène choisie.",
+        "Créez-en avant les révisions importantes et comparez les versions."
+      ]
+    }
+  ]
+}

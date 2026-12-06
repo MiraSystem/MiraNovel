@@ -1,21 +1,48 @@
-MIT License
-
+MiraNovel – Lizenzbedingungen
 Copyright (c) 2026 Kemal Akçocuk (MiraNovel)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Geltungsbereich
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Die folgenden Bedingungen gelten für MiraNovel-eigene Änderungen, die nach
+Commit 1c556e0105da6b7d29e9fc68c6140e88e60a4e4f veröffentlicht werden, soweit
+MiraNovel die hierfür nötigen Rechte besitzt und für einzelne Dateien keine
+abweichende Lizenz angegeben ist.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Für den bereits unter MIT veröffentlichten Code gelten die erteilten
+MIT-Nutzungsrechte weiter, einschließlich der geschäftlichen Nutzung.
+Der bisherige Lizenztext liegt in licenses/MIT.txt. Für Drittkomponenten
+gelten jeweils deren eigene Lizenzbedingungen und Hinweise.
+
+Nichtkommerzielle Nutzung
+
+Kemal Akçocuk bietet als Lizenzgeber die erfassten Änderungen unter der unveränderten
+PolyForm Noncommercial License 1.0.0 an. Der Lizenztext liegt in
+licenses/PolyForm-Noncommercial-1.0.0.md und ist unter
+https://polyformproject.org/licenses/noncommercial/1.0.0 abrufbar.
+
+Required Notice: Copyright (c) 2026 Kemal Akçocuk (MiraNovel)
+
+Zusätzliche Erlaubnis für eigene literarische Werke
+
+Einzelpersonen dürfen MiraNovel kostenlos nutzen, um eigene literarische
+Werke in eigener Verantwortung zu schreiben, zu bearbeiten, zu
+veröffentlichen und zu verkaufen. Die Erlaubnis gilt auch für Honorare,
+Tantiemen und Verkaufserlöse aus diesen Werken. Sie gilt für die eigene
+Autorentätigkeit. Die Nutzung im Auftrag eines Kunden oder im Rahmen der
+Arbeit für ein Unternehmen oder einen Verlag fällt unter die
+Geschäftslizenz, soweit sie nicht bereits nach den unveränderten
+PolyForm-Bedingungen zulässig ist.
+
+Geschäftslizenz
+
+Für geschäftliche Nutzung, die durch die vorstehenden Erlaubnisse nicht
+gedeckt ist, kann vor Nutzungsbeginn eine gesonderte Geschäftslizenz
+erworben werden. Die Gebühr fällt einmalig je Lizenznehmer an. Lizenznehmer
+ist das im Angebot benannte Unternehmen oder die benannte selbstständige
+Person. Bei Unternehmen sind deren Mitarbeitende für die Nutzung im
+Rahmen ihrer Tätigkeit für dieses Unternehmen mit umfasst. Das Angebot
+nennt den Preis und die erfassten Versionen. Es fallen keine laufenden
+Abonnementgebühren an.
+
+Anfragen zur Geschäftslizenz:
+https://github.com/OlgunBeyaz/MiraNovel/issues

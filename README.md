@@ -1,6 +1,6 @@
 # MiraNovel
 
-MiraNovel ist eine Open-Source-Desktop-App zum Schreiben, Planen und Überarbeiten von Romanen und anderen langen Manuskripten. Manuskripte, Figuren und Recherche bleiben in einem lokalen Projekt zusammen. Für optionale KI-Funktionen kannst du einen lokalen oder einen externen Anbieter konfigurieren.
+MiraNovel ist eine Desktop-App zum Schreiben, Planen und Überarbeiten von Romanen und anderen langen Manuskripten. Manuskripte, Figuren und Recherche bleiben in einem lokalen Projekt zusammen. Für optionale KI-Funktionen kannst du einen lokalen oder einen externen Anbieter konfigurieren.
 
 ## Was du mit MiraNovel machen kannst
 
@@ -45,6 +45,10 @@ cargo test
 
 Fehlerberichte und Vorschläge kannst du über die [GitHub-Issues](https://github.com/OlgunBeyaz/MiraNovel/issues) einreichen.
 
-## Lizenz
+## Lizenz und geschäftliche Nutzung
 
-Der MiraNovel-Quellcode steht unter der [MIT-Lizenz](LICENSE). Für mitgelieferte Wörterbücher und andere Drittkomponenten gelten deren jeweilige Lizenzen.
+- **Kostenlos** ist die private, nichtkommerzielle Nutzung. Wenn du eigene literarische Werke in eigener Verantwortung schreibst, kannst du sie auch veröffentlichen und verkaufen, ohne eine Geschäftslizenz zu erwerben.
+- **Eine einmalige Lizenzgebühr** gilt für den geschäftlichen Einsatz, etwa im Unternehmen, im Verlag oder für Kundenaufträge. Die Lizenzbedingungen erläutern die Ausnahmen für bestimmte Einrichtungen. Die Geschäftslizenz gilt pro Unternehmen oder selbstständiger Person. Bei Unternehmen deckt sie die Mitarbeitenden für ihre Arbeit für dieses Unternehmen ab. Es gibt keine laufenden Abonnementgebühren.
+- **Preis auf Anfrage.** Frag über [GitHub Issues](https://github.com/OlgunBeyaz/MiraNovel/issues) nach einem Angebot für die Geschäftslizenz.
+
+Die [Lizenzbedingungen](LICENSE) gelten für neue MiraNovel-eigene Änderungen. Bereits unter der [MIT-Lizenz](licenses/MIT.txt) veröffentlichter Code darf weiterhin unter der MIT-Lizenz genutzt werden, auch geschäftlich. Für mitgelieferte Wörterbücher und andere Drittkomponenten gelten deren jeweilige Lizenzen.

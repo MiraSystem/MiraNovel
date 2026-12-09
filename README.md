@@ -1,5 +1,7 @@
 # MiraNovel
 
+**Deutsch** | [English](README.en.md) | [Türkçe](README.tr.md)
+
 MiraNovel ist eine Desktop-App zum Schreiben, Planen und Überarbeiten von Romanen und anderen langen Manuskripten. Manuskripte, Figuren und Recherche bleiben in einem lokalen Projekt zusammen. Für optionale KI-Funktionen kannst du einen lokalen oder einen externen Anbieter konfigurieren.
 
 ## Was du mit MiraNovel machen kannst
@@ -20,7 +22,7 @@ Starte MiraNovel und lege ein neues Projekt an, öffne eine vorhandene `.miranov
 Du brauchst Git, Node.js (20.19+ innerhalb der 20er-Reihe oder ab 22.12), Rust mit Cargo und die [Tauri-Systemabhängigkeiten für dein Betriebssystem](https://v2.tauri.app/start/prerequisites/).
 
 ```bash
-git clone https://github.com/OlgunBeyaz/MiraNovel.git
+git clone https://github.com/MiraSystem/MiraNovel.git
 cd MiraNovel
 npm ci
 npm run tauri dev
@@ -43,12 +45,12 @@ cargo clippy -- -D warnings
 cargo test
 ```
 
-Fehlerberichte und Vorschläge kannst du über die [GitHub-Issues](https://github.com/OlgunBeyaz/MiraNovel/issues) einreichen.
+Fehlerberichte und Vorschläge kannst du über die [GitHub-Issues](https://github.com/MiraSystem/MiraNovel/issues) einreichen.
 
 ## Lizenz und geschäftliche Nutzung
 
 - **Kostenlos** ist die private, nichtkommerzielle Nutzung. Wenn du eigene literarische Werke in eigener Verantwortung schreibst, kannst du sie auch veröffentlichen und verkaufen, ohne eine Geschäftslizenz zu erwerben.
 - **Eine einmalige Lizenzgebühr** gilt für den geschäftlichen Einsatz, etwa im Unternehmen, im Verlag oder für Kundenaufträge. Die Lizenzbedingungen erläutern die Ausnahmen für bestimmte Einrichtungen. Die Geschäftslizenz gilt pro Unternehmen oder selbstständiger Person. Bei Unternehmen deckt sie die Mitarbeitenden für ihre Arbeit für dieses Unternehmen ab. Es gibt keine laufenden Abonnementgebühren.
-- **Preis auf Anfrage.** Frag über [GitHub Issues](https://github.com/OlgunBeyaz/MiraNovel/issues) nach einem Angebot für die Geschäftslizenz.
+- **Preis auf Anfrage.** Frag über [GitHub Issues](https://github.com/MiraSystem/MiraNovel/issues) nach einem Angebot für die Geschäftslizenz.
 
 Die [Lizenzbedingungen](LICENSE) gelten für neue MiraNovel-eigene Änderungen. Bereits unter der [MIT-Lizenz](licenses/MIT.txt) veröffentlichter Code darf weiterhin unter der MIT-Lizenz genutzt werden, auch geschäftlich. Für mitgelieferte Wörterbücher und andere Drittkomponenten gelten deren jeweilige Lizenzen.
